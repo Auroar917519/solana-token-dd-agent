@@ -1,0 +1,1 @@
+{"description":"One-click Solana token due-diligence memo agent, powered by CoinGecko","license":"MIT","name":"solana-token-dd-agent","private":true,"scripts":{"screenshots":"node scripts/screenshots.mjs","snapshot":"node scripts/fetch-snapshot.mjs","start":"node server.mjs"},"type":"module","version":"1.0.0"}
