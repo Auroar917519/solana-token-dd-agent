@@ -12,7 +12,28 @@ export const GT_BASE = "https://api.geckoterminal.com/api/v2";
 export const DEFAULT_RPCS = [
   "https://api.mainnet-beta.solana.com",
   "https://solana-rpc.publicnode.com",
+  // Keyless endpoint that serves getTokenLargestAccounts (the method is
+  // disabled on Solana's official public endpoint and blocked on
+  // PublicNode's keyless tier). Tried first for that method; see
+  // orderRpcsForMethod.
+  "https://rpc.magicblock.app/mainnet",
 ];
+
+// Endpoint order per method. getTokenLargestAccounts is disabled on the
+// official public endpoint and refused by PublicNode keyless, so the
+// keyless endpoint known to serve it goes first for that method. A
+// user-supplied endpoint (SOLANA_RPC_URL, prepended by callers) always
+// stays first.
+export function orderRpcsForMethod(method, rpcs) {
+  if (method !== "getTokenLargestAccounts") return rpcs;
+  const userFirst = rpcs.length && !DEFAULT_RPCS.includes(rpcs[0]) ? [rpcs[0]] : [];
+  const rest = rpcs.filter((r) => !userFirst.includes(r));
+  return [
+    ...userFirst,
+    ...rest.filter((r) => r.includes("magicblock")),
+    ...rest.filter((r) => !r.includes("magicblock")),
+  ];
+}
 
 export function cgConfig({ apiKey = "", plan = "" } = {}) {
   // With a key, onchain DEX data comes from CoinGecko's /onchain endpoints.
@@ -140,11 +161,11 @@ export function buildRiskFlags(m) {
     else add("ok", "Liquidity spread across pools", `Top pool holds ${l.topPoolSharePct.toFixed(1)}% of reserves across ${l.poolCount} pools.`, `${ocLabel} pools`);
   }
   if (c.top10SharePct != null) {
-    if (c.top10SharePct > 50) add("high", "Top-10 holder concentration > 50%", `Top 10 token accounts hold ${c.top10SharePct.toFixed(1)}% of supply.`, "Solana RPC getTokenLargestAccounts");
-    else if (c.top10SharePct > 30) add("medium", "Top-10 holder concentration elevated", `Top 10 token accounts hold ${c.top10SharePct.toFixed(1)}% of supply.`, "Solana RPC getTokenLargestAccounts");
-    else add("ok", "Holder concentration moderate", `Top 10 token accounts hold ${c.top10SharePct.toFixed(1)}% of supply.`, "Solana RPC getTokenLargestAccounts");
+    if (c.top10SharePct > 50) add("high", "Top-10 holder concentration > 50%", `Top 10 holders hold ${c.top10SharePct.toFixed(1)}% of supply.`, c.top10Source || "Solana RPC getTokenLargestAccounts");
+    else if (c.top10SharePct > 30) add("medium", "Top-10 holder concentration elevated", `Top 10 holders hold ${c.top10SharePct.toFixed(1)}% of supply.`, c.top10Source || "Solana RPC getTokenLargestAccounts");
+    else add("ok", "Holder concentration moderate", `Top 10 holders hold ${c.top10SharePct.toFixed(1)}% of supply.`, c.top10Source || "Solana RPC getTokenLargestAccounts");
   } else {
-    add("unknown", "Holder concentration unavailable", "getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify.", "Solana RPC getTokenLargestAccounts");
+    add("unknown", "Holder concentration unavailable", "getTokenLargestAccounts failed on all configured RPC endpoints in this run (the method is heavily throttled on Solana's official public endpoint and blocked on some keyless tiers). Concentration is NOT assumed safe. Add a CoinGecko API key (uses /onchain top_holders) or a dedicated RPC to verify.", "Solana RPC getTokenLargestAccounts");
   }
   if (s.dailyVolatilityPct != null) {
     if (s.dailyVolatilityPct > 12) add("high", "Extreme volatility", `30d daily volatility is ${s.dailyVolatilityPct.toFixed(1)}% (stdev of daily log returns).`, "CoinGecko market_chart");
@@ -216,8 +237,8 @@ export function buildQA(m) {
   });
   qa.push({
     q: "How concentrated are the largest holders?",
-    a: c.top10SharePct != null ? `The top 10 token accounts hold ${c.top10SharePct.toFixed(1)}% of total supply (${fmtNum(c.supplyUi, 0)} tokens). Note: token accounts include pool/treasury accounts, so this is an upper bound on whale concentration. Evidence: Solana RPC getTokenLargestAccounts.`
-      : "Unavailable in this run: getTokenLargestAccounts is heavily rate-limited on public RPC endpoints. This memo does not assume concentration is low — re-run with a dedicated RPC (SOLANA_RPC_URL, e.g. a free Helius key) to verify.",
+    a: c.top10SharePct != null ? `The top 10 holders hold ${c.top10SharePct.toFixed(1)}% of total supply (${fmtNum(c.supplyUi, 0)} tokens). Note: holders include pool/treasury accounts, so this is an upper bound on whale concentration. Evidence: ${c.top10Source || "Solana RPC getTokenLargestAccounts"}.`
+      : "Unavailable in this run: getTokenLargestAccounts failed on every configured RPC endpoint (the method is heavily throttled on Solana's official public endpoint and blocked on some keyless tiers). This memo does not assume concentration is low — re-run with a CoinGecko API key (uses /onchain top_holders) or a dedicated RPC (SOLANA_RPC_URL) to verify.",
   });
   qa.push({
     q: "Why did it move over the last 7 days?",
@@ -446,14 +467,18 @@ export async function runPipeline(input, opts = {}) {
   if (address) {
     const rpcCall = async (method, params) => {
       let lastErr = null;
-      for (const rpc of rpcs) {
+      const tried = [];
+      for (const rpc of orderRpcsForMethod(method, rpcs)) {
+        tried.push(new URL(rpc).host);
         try {
           const { data } = await fetchJson(rpc, { method: "POST", body: { jsonrpc: "2.0", id: 1, method, params }, tag: "rpc" });
           if (data.error) throw new Error(`${method} @ ${new URL(rpc).host}: ${data.error.message || JSON.stringify(data.error).slice(0, 120)}`);
           return { result: data.result, rpc };
         } catch (e) { lastErr = e; }
       }
-      throw lastErr || new Error(`${method} failed on all RPC endpoints`);
+      const err = lastErr || new Error(`${method} failed on all RPC endpoints`);
+      err.triedHosts = tried;
+      throw err;
     };
     await step("mint", "Mint / freeze authority (RPC)", "Solana RPC getAccountInfo", async () => {
       const { result, rpc } = await rpcCall("getAccountInfo", [address, { encoding: "jsonParsed" }]);
@@ -466,10 +491,29 @@ export async function runPipeline(input, opts = {}) {
       m.control.supplyUi = Number(info.supply) / 10 ** info.decimals;
       return `mintAuthority ${m.control.mintAuthority ? "ACTIVE" : "renounced"} · freezeAuthority ${m.control.freezeAuthority ? "present" : "none"} · supply ${fmtNum(m.control.supplyUi, 0)}`;
     });
-    await step("largest", "Top holder concentration (RPC)", "Solana RPC getTokenLargestAccounts", async (rec) => {
+    await step("largest", "Top holder concentration", cg.useOnchain ? `${cg.base}/onchain/networks/solana/tokens/{mint}/top_holders` : "Solana RPC getTokenLargestAccounts", async (rec) => {
+      // With a CoinGecko key, /onchain top_holders is the reliable source
+      // (getTokenLargestAccounts is 429-throttled on Solana's official
+      // public endpoint and blocked on several keyless tiers). Keyless
+      // runs use the RPC chain; failure degrades to unknown, never safe.
+      if (cg.useOnchain) {
+        try {
+          const url = `${cg.base}/onchain/networks/solana/tokens/${address}/top_holders`;
+          const { data } = await fetchJson(url, { headers: cg.headers, tag: "cg" });
+          const holders = data?.data?.attributes?.holders || [];
+          if (!holders.length) throw new Error("top_holders returned no holders");
+          const top10 = holders.slice(0, 10);
+          m.control.top10SharePct = top10.reduce((s, h) => s + (Number(h.percentage) || 0), 0);
+          m.control.topAccounts = top10.map((h) => ({ address: h.address, percentage: Number(h.percentage) || null }));
+          m.control.top10Source = "CoinGecko /onchain top_holders";
+          src("Top-10 holder concentration", url);
+          return `Top 10 holders hold ${m.control.top10SharePct.toFixed(1)}% of supply`;
+        } catch (e) { /* fall through to RPC chain */ }
+      }
       try {
         const { result, rpc } = await rpcCall("getTokenLargestAccounts", [address]);
-        src("Top-10 holder concentration", `Solana RPC getTokenLargestAccounts (${new URL(rpc).host})`);
+        m.control.top10Source = `Solana RPC getTokenLargestAccounts (${new URL(rpc).host})`;
+        src("Top-10 holder concentration", m.control.top10Source);
         const top10 = (result.value || []).slice(0, 10);
         const sum = top10.reduce((s, a) => s + (a.uiAmount || 0), 0);
         m.control.top10SharePct = m.control.supplyUi ? (sum / m.control.supplyUi) * 100 : null;
@@ -478,7 +522,7 @@ export async function runPipeline(input, opts = {}) {
       } catch (e) {
         rec.status = "warn";
         m.control.top10SharePct = null;
-        unknowns.push(`Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (${String(e.message).slice(0, 140)}). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.`);
+        unknowns.push(`Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (tried: ${(e.triedHosts || []).join(", ") || "none"}; last error: ${String(e.message).slice(0, 140)}). The method is heavily throttled on Solana's official public endpoint and blocked on some keyless tiers; add a CoinGecko API key above (uses /onchain top_holders) or set SOLANA_RPC_URL to a dedicated endpoint to verify. Concentration is not assumed low.`);
         return "Unavailable (RPC rate limit) — memo flags this as unknown, not safe";
       }
     });

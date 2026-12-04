@@ -1,4 +1,4 @@
-import { runPipeline, cgConfig, fmtUsd, fmtNum, fmtPct, fmtPrice, shortAddr, DEFAULT_RPCS } from "./dd-core.js";
+import { runPipeline, cgConfig, fmtUsd, fmtNum, fmtPct, fmtPrice, shortAddr, DEFAULT_RPCS } from "./dd-core.js?v=5";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

@@ -30,13 +30,13 @@ Snapshot generated 2026-12-04 (CoinGecko Pro key, `/onchain` endpoints):
 
 | Token | Why it's included | Risk rating | Headline numbers |
 |---|---|---|---|
-| JUP (Jupiter) | Large-cap Solana DEX token, renounced mint | **Low** (0.5) | mcap $776M · reserves $3.53M · 7d −1.1% vs SOL −4.2% |
-| BONK | Major memecoin | **Low** (0.5) | mcap $179M · reserves $790k · 7d −6.5% |
-| RAY (Raydium) | Established AMM token | **Low** (0.5) | mcap $344M · reserves $13.0M · 7d −1.7% |
-| PYTH | Oracle/infrastructure token | **Low** (0.5) | mcap $359M · reserves $427k · 7d −6.3% |
-| BB84 | Micro-cap picked from GeckoTerminal trending — demonstrates the risk-flag path | **High** (9.5) | mcap $165k · reserves $38.5k · top pool 99.2% · vol 32.4%/day · 7d +78.1% |
+| JUP (Jupiter) | Large-cap Solana DEX token, renounced mint | **Moderate** (2) | mcap $776M · reserves $3.53M · top-10 holders 64.6% · 7d −1.1% vs SOL −4.2% |
+| BONK | Major memecoin | **Low** (1) | mcap $179M · reserves $790k · top-10 holders 40.6% · 7d −6.5% |
+| RAY (Raydium) | Established AMM token | **Moderate** (2) | mcap $344M · reserves $13.0M · top-10 holders 82.8% · 7d −1.7% |
+| PYTH | Oracle/infrastructure token | **Low** (1) | mcap $359M · reserves $427k · top-10 holders 45.7% · 7d −6.3% |
+| BB84 | Micro-cap picked from GeckoTerminal trending — demonstrates the risk-flag path | **High** (11) | mcap $165k · reserves $38.5k · top pool 99.2% · top-10 holders 71.8% · vol 32.4%/day · 7d +78.1% |
 
-The four established tokens score Low because every verifiable check passes (renounced mint, no freeze authority, adequate spread liquidity, moderate volatility); their only non-ok item is holder concentration, which public RPCs would not return and is therefore flagged *unknown* (0.5) rather than assumed safe. BB84 triggers six adverse flags — very low liquidity, single-pool concentration, extreme volatility, −85% max drawdown, micro-cap, young pools — while its mint is also renounced, showing the flags are evidence-based rather than a blanket "small = bad" verdict.
+Holder concentration comes from CoinGecko `/onchain` top_holders (top-10 share of supply, pool/treasury accounts included, so it is an upper bound on whale concentration). It is the one adverse flag on JUP and RAY — both have renounced mints, no freeze authority and deep spread liquidity, but their top-10 holder share exceeds 50%, which the rules score as elevated concentration risk rather than waving through. BB84 triggers seven adverse flags — very low liquidity, single-pool concentration, extreme volatility, −85% max drawdown, micro-cap, young pools, concentrated holders — while its mint is also renounced, showing the flags are evidence-based rather than a blanket "small = bad" verdict.
 
 ## How CoinGecko API is used
 
@@ -48,6 +48,7 @@ The four established tokens score Low because every verifiable check passes (ren
 | SOL benchmark | `GET /coins/solana/market_chart?days=30` | Market-beta attribution baseline |
 | Category peers | `GET /coins/categories/list` + `GET /coins/markets?category=&price_change_percentage=7d` | Peer table + category median 7d return |
 | Onchain token + pools (keyed) | `GET /onchain/networks/solana/tokens/{address}` and `.../pools` | DEX identity, FDV, reserves, pool depth/concentration, pool age, 24h DEX volume |
+| Top holders (keyed) | `GET /onchain/networks/solana/tokens/{address}/top_holders` | Top-10 holder concentration as % of supply (primary source when a key is present) |
 
 **Key handling — read this before judging the live mode:**
 
@@ -63,7 +64,7 @@ Solana JSON-RPC supplies the **control-plane facts that market APIs cannot**:
 - `getAccountInfo` (jsonParsed) on the mint account → **mint authority** and **freeze authority** (null = renounced — the single most important safety signal), decimals, on-chain supply.
 - `getTokenLargestAccounts` → top-10 token-account concentration as a share of supply.
 
-Endpoints: `api.mainnet-beta.solana.com` by default, `solana-rpc.publicnode.com` as fallback, overridable via `SOLANA_RPC_URL` (e.g. a free Helius endpoint). Public RPCs rate-limit `getTokenLargestAccounts` aggressively (HTTP 429); the pipeline retries across endpoints with backoff and, if it still fails, the memo **explicitly marks holder concentration as unknown** rather than assuming it is safe.
+Endpoints: `api.mainnet-beta.solana.com` and `solana-rpc.publicnode.com` for account reads, plus `rpc.magicblock.app` — a keyless endpoint that serves `getTokenLargestAccounts` in browsers, tried first for that method. All overridable via `SOLANA_RPC_URL` (a dedicated endpoint then goes first). Holder concentration prefers CoinGecko `/onchain` top_holders when a key is present, because `getTokenLargestAccounts` is heavily 429-throttled on Solana's official public endpoint and blocked on some keyless tiers; the RPC chain is the keyless fallback. If every source fails, the memo **explicitly marks holder concentration as unknown** rather than assuming it is safe, and lists what was tried.
 
 ## Agent pipeline & methodology
 
@@ -79,7 +80,7 @@ The memo (page + downloadable `.md`) contains: Executive summary with rating bad
 
 ## Limitations (stated plainly)
 
-- **Holder concentration is often unavailable on public RPCs** due to 429 rate limits on `getTokenLargestAccounts`; the memo flags this as unknown. A dedicated RPC (`SOLANA_RPC_URL`) fixes it. When available, concentration counts token accounts (including pool/treasury accounts), so it overstates individual-whale concentration.
+- **Holder concentration source order**: CoinGecko `/onchain` top_holders when a key is present (the snapshot examples use it); keyless runs fall back to Solana RPC `getTokenLargestAccounts`, which is heavily throttled on the official public endpoint and blocked on some keyless tiers — the pipeline tries `rpc.magicblock.app` first for that method, then fallbacks, and flags concentration as unknown (listing what was tried) only if all fail. A dedicated RPC (`SOLANA_RPC_URL`) overrides the order. Concentration counts holder/token accounts including pool and treasury accounts, so it overstates individual-whale concentration.
 - This is **market/liquidity/control diligence, not a contract audit**: it does not verify code, team identity, LP lock/burn status, or wash trading. Pool reserves can be withdrawn by LPs unless locked.
 - Beta/alpha attribution uses 30 daily observations — indicative, not precise; n and correlation are reported so readers can discount it.
 - Keyless live mode can hit CoinGecko 429s under repeated runs; the UI explains this and snapshot examples remain fully usable.

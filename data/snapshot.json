@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T04:06:36.223Z",
+  "generatedAt": "2026-12-04T05:56:59.102Z",
   "generator": "scripts/fetch-snapshot.mjs",
   "coingeckoMode": "pro-key",
   "note": "Real data fetched from CoinGecko (including /onchain endpoints when a key is configured), GeckoTerminal and Solana RPC. Every figure traces to an endpoint + fetch time in each token's Sources section.",
   "tokens": [
     {
-      "generatedAt": "2026-12-04T04:04:23.483Z",
+      "generatedAt": "2026-12-04T05:56:53.798Z",
       "input": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
       "token": {
         "name": "Jupiter",
@@ -230,14 +230,57 @@
         "volume24hUsd": 8302173.528002196,
         "topPoolSharePct": 45.32049988694008,
         "volumeToReserve": 2.3506590726188206,
-        "oldestPoolAgeDays": 1030.0832011458333
+        "oldestPoolAgeDays": 1030.1613293402777
       },
       "control": {
         "mintAuthority": null,
         "freezeAuthority": null,
         "decimals": 6,
         "supplyUi": 6861485400.082284,
-        "top10SharePct": null
+        "top10SharePct": 64.64630000000001,
+        "topAccounts": [
+          {
+            "address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+            "percentage": 24.776
+          },
+          {
+            "address": "61aq585V8cR2sZBeawJFt2NPqmN7zDi1sws4KLs5xHXV",
+            "percentage": 24.5238
+          },
+          {
+            "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+            "percentage": 2.8778
+          },
+          {
+            "address": "FVhQ3QHvXudWSdGix2sdcG47YmrmUxRhf3KCBmiKfekf",
+            "percentage": 2.5272
+          },
+          {
+            "address": "6DByueU46di4eSLW19Q5dg3oCBGL4knENTtHqVxrWA3P",
+            "percentage": 2.3303
+          },
+          {
+            "address": "Any5gL74oUQy9Psb3goym9STaYMau4CMrTkryS37T7iz",
+            "percentage": 1.8988
+          },
+          {
+            "address": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
+            "percentage": 1.8418
+          },
+          {
+            "address": "CPZmKkAhD2wv1Z21EUZvdH8ZeSD13geAnSfyVBwcW8XK",
+            "percentage": 1.5138
+          },
+          {
+            "address": "6wsjaQTidXNqmPDw4st2yMtFmTk7yyBEox5SydFQeJe7",
+            "percentage": 1.376
+          },
+          {
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "percentage": 0.9808
+          }
+        ],
+        "top10Source": "CoinGecko /onchain top_holders"
       },
       "peers": [
         {
@@ -302,41 +345,45 @@
         {
           "figure": "Token identity, FDV, reserves (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-          "fetchedAt": "2026-12-04T04:04:23.485Z"
+          "fetchedAt": "2026-12-04T05:56:53.802Z"
         },
         {
           "figure": "Price, market cap, FDV, supply, categories",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana",
-          "fetchedAt": "2026-12-04T04:04:23.497Z"
+          "fetchedAt": "2026-12-04T05:56:53.810Z"
         },
         {
           "figure": "30d price/volume series, volatility, drawdown",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T04:04:23.549Z"
+          "fetchedAt": "2026-12-04T05:56:53.836Z"
         },
         {
           "figure": "SOL 30d benchmark series",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T04:04:23.566Z"
+          "fetchedAt": "2026-12-04T05:56:53.848Z"
         },
         {
           "figure": "Pool reserves, DEX volume, pool age (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?page=1",
-          "fetchedAt": "2026-12-04T04:04:23.578Z"
+          "fetchedAt": "2026-12-04T05:56:53.855Z"
         },
         {
           "figure": "Mint/freeze authority, on-chain supply",
           "endpoint": "Solana RPC getAccountInfo (api.mainnet-beta.solana.com)",
-          "fetchedAt": "2026-12-04T04:04:23.580Z"
+          "fetchedAt": "2026-12-04T05:56:53.856Z"
+        },
+        {
+          "figure": "Top-10 holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders",
+          "fetchedAt": "2026-12-04T05:56:54.531Z"
         },
         {
           "figure": "Category peer market caps & 7d changes",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-exchange&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d",
-          "fetchedAt": "2026-12-04T04:04:40.407Z"
+          "fetchedAt": "2026-12-04T05:56:54.551Z"
         }
       ],
       "unknowns": [
-        "Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 403 for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.",
         "This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.",
         "Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration."
       ],
@@ -1526,10 +1573,10 @@
         "lines": [
           "Token 7d return is -1.1% vs SOL -4.2% over the same window.",
           "Estimated 30d beta to SOL is 1.02 (correlation 0.66, n=30 daily returns), so the market-beta component explains about -4.3% of the move.",
-          "Residual (token-specific alpha) is +3.1% \u2014 the token outperformed what market beta alone predicts.",
+          "Residual (token-specific alpha) is +3.1% — the token outperformed what market beta alone predicts.",
           "Category median 7d return is -4.2%; the token beat its category by +3.1%.",
-          "Volume signal: last-3d average volume is 1.09\u00d7 the 30d mean (z-score 0.42) \u2014 volume was broadly in line with the 30d baseline.",
-          "DEX turnover: 24h volume $8,302,174 equals 2.35\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "Volume signal: last-3d average volume is 1.09× the 30d mean (z-score 0.42) — volume was broadly in line with the 30d baseline.",
+          "DEX turnover: 24h volume $8,302,174 equals 2.35× total reserves — very high churn relative to depth, consistent with speculative flow."
         ]
       },
       "flags": [
@@ -1558,10 +1605,10 @@
           "source": "CoinGecko /onchain pools"
         },
         {
-          "severity": "unknown",
-          "title": "Holder concentration unavailable",
-          "evidence": "getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify.",
-          "source": "Solana RPC getTokenLargestAccounts"
+          "severity": "high",
+          "title": "Top-10 holder concentration > 50%",
+          "evidence": "Top 10 holders hold 64.6% of supply.",
+          "source": "CoinGecko /onchain top_holders"
         },
         {
           "severity": "ok",
@@ -1572,15 +1619,15 @@
         {
           "severity": "ok",
           "title": "FDV close to market cap",
-          "evidence": "FDV/market cap = 2.07\u00d7.",
+          "evidence": "FDV/market cap = 2.07×.",
           "source": "CoinGecko coin detail"
         }
       ],
       "rating": {
-        "score": 0.5,
-        "rating": "Low"
+        "score": 2,
+        "rating": "Moderate"
       },
-      "summary": "Jupiter (JUP) \u2014 risk rating Low (score 0.5). Price $0.2339, market cap $776,386,712, 7d -1.1% vs SOL -4.2%. DEX reserves $3,531,849 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.",
+      "summary": "Jupiter (JUP) — risk rating Moderate (score 2). Price $0.2339, market cap $776,386,712, 7d -1.1% vs SOL -4.2%. DEX reserves $3,531,849 across 20 pools. High-severity flags: top-10 holder concentration > 50%. Mint authority renounced; freeze authority absent.",
       "qa": [
         {
           "q": "Can the team mint more tokens?",
@@ -1596,15 +1643,15 @@
         },
         {
           "q": "How concentrated are the largest holders?",
-          "a": "Unavailable in this run: getTokenLargestAccounts is heavily rate-limited on public RPC endpoints. This memo does not assume concentration is low \u2014 re-run with a dedicated RPC (SOLANA_RPC_URL, e.g. a free Helius key) to verify."
+          "a": "The top 10 holders hold 64.6% of total supply (6,861,485,400 tokens). Note: holders include pool/treasury accounts, so this is an upper bound on whale concentration. Evidence: CoinGecko /onchain top_holders."
         },
         {
           "q": "Why did it move over the last 7 days?",
-          "a": "Token 7d return is -1.1% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.02 (correlation 0.66, n=30 daily returns), so the market-beta component explains about -4.3% of the move. Residual (token-specific alpha) is +3.1% \u2014 the token outperformed what market beta alone predicts. Category median 7d return is -4.2%; the token beat its category by +3.1%. Volume signal: last-3d average volume is 1.09\u00d7 the 30d mean (z-score 0.42) \u2014 volume was broadly in line with the 30d baseline. DEX turnover: 24h volume $8,302,174 equals 2.35\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "a": "Token 7d return is -1.1% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.02 (correlation 0.66, n=30 daily returns), so the market-beta component explains about -4.3% of the move. Residual (token-specific alpha) is +3.1% — the token outperformed what market beta alone predicts. Category median 7d return is -4.2%; the token beat its category by +3.1%. Volume signal: last-3d average volume is 1.09× the 30d mean (z-score 0.42) — volume was broadly in line with the 30d baseline. DEX turnover: 24h volume $8,302,174 equals 2.35× total reserves — very high churn relative to depth, consistent with speculative flow."
         },
         {
           "q": "What is the single biggest risk?",
-          "a": "No high/medium flags triggered in this run; residual risk is mainly general market volatility. See Security flags for the full checklist."
+          "a": "Top-10 holder concentration > 50%. Top 10 holders hold 64.6% of supply. Overall risk rating: Moderate (score 2)."
         }
       ],
       "steps": [
@@ -1613,45 +1660,45 @@
           "label": "Resolve token",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}",
           "status": "ok",
-          "ms": 1,
+          "ms": 4,
           "summary": "Jupiter (JUP), CoinGecko id \"jupiter-exchange-solana\" via CoinGecko /onchain",
-          "fetchedAt": "2026-12-04T04:04:23.484Z"
+          "fetchedAt": "2026-12-04T05:56:53.799Z"
         },
         {
           "id": "cg-detail",
           "label": "CoinGecko coin detail",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana",
           "status": "ok",
-          "ms": 52,
-          "summary": "Jupiter \u00b7 mcap $776,386,712 \u00b7 categories: Decentralized Exchange (DEX), Exchange-based Tokens, Decentralized Finance (DeFi)",
-          "fetchedAt": "2026-12-04T04:04:23.485Z"
+          "ms": 27,
+          "summary": "Jupiter · mcap $776,386,712 · categories: Decentralized Exchange (DEX), Exchange-based Tokens, Decentralized Finance (DeFi)",
+          "fetchedAt": "2026-12-04T05:56:53.802Z"
         },
         {
           "id": "chart",
           "label": "Price & volume history (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?days=30",
           "status": "ok",
-          "ms": 15,
-          "summary": "7d -1.1% \u00b7 30d -11.5% \u00b7 vol 5.1%/day",
-          "fetchedAt": "2026-12-04T04:04:23.538Z"
+          "ms": 10,
+          "summary": "7d -1.1% · 30d -11.5% · vol 5.1%/day",
+          "fetchedAt": "2026-12-04T05:56:53.829Z"
         },
         {
           "id": "sol-chart",
           "label": "SOL benchmark (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?days=30",
           "status": "ok",
-          "ms": 18,
+          "ms": 12,
           "summary": "SOL 7d -4.2%",
-          "fetchedAt": "2026-12-04T04:04:23.553Z"
+          "fetchedAt": "2026-12-04T05:56:53.839Z"
         },
         {
           "id": "pools",
           "label": "DEX liquidity pools",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}/pools",
           "status": "ok",
-          "ms": 8,
-          "summary": "20 pools \u00b7 reserves $3,531,849 \u00b7 top pool 45.3%",
-          "fetchedAt": "2026-12-04T04:04:23.571Z"
+          "ms": 4,
+          "summary": "20 pools · reserves $3,531,849 · top pool 45.3%",
+          "fetchedAt": "2026-12-04T05:56:53.851Z"
         },
         {
           "id": "mint",
@@ -1659,32 +1706,32 @@
           "endpoint": "Solana RPC getAccountInfo",
           "status": "ok",
           "ms": 1,
-          "summary": "mintAuthority renounced \u00b7 freezeAuthority none \u00b7 supply 6,861,485,400",
-          "fetchedAt": "2026-12-04T04:04:23.579Z"
+          "summary": "mintAuthority renounced · freezeAuthority none · supply 6,861,485,400",
+          "fetchedAt": "2026-12-04T05:56:53.856Z"
         },
         {
           "id": "largest",
-          "label": "Top holder concentration (RPC)",
-          "endpoint": "Solana RPC getTokenLargestAccounts",
-          "status": "warn",
-          "ms": 15391,
-          "summary": "Unavailable (RPC rate limit) \u2014 memo flags this as unknown, not safe",
-          "fetchedAt": "2026-12-04T04:04:23.580Z"
+          "label": "Top holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{mint}/top_holders",
+          "status": "ok",
+          "ms": 674,
+          "summary": "Top 10 holders hold 64.6% of supply",
+          "fetchedAt": "2026-12-04T05:56:53.857Z"
         },
         {
           "id": "peers",
           "label": "Category peers",
-          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=\u2026",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=…",
           "status": "ok",
-          "ms": 1436,
+          "ms": 21,
           "summary": "Decentralized Exchange (DEX): 5 peers loaded",
-          "fetchedAt": "2026-12-04T04:04:38.971Z"
+          "fetchedAt": "2026-12-04T05:56:54.531Z"
         }
       ],
-      "markdown": "# Token Due Diligence Memo \u2014 Jupiter (JUP)\n\n- **Risk rating:** Low (score 0.5)\n- **Generated:** 2026-12-04T04:04:23.483Z\n- **Solana mint:** `JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN`\n- **CoinGecko id:** jupiter-exchange-solana\n\n## Executive summary\nJupiter (JUP) \u2014 risk rating Low (score 0.5). Price $0.2339, market cap $776,386,712, 7d -1.1% vs SOL -4.2%. DEX reserves $3,531,849 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.2339 |\n| Market cap | $776,386,712 |\n| FDV | $1,604,873,043 |\n| 24h volume (DEX) | $8,302,174 |\n| 7d change | -1.1% |\n| 30d change | -11.5% |\n| Daily volatility (30d) | 5.1% |\n| Max drawdown (30d) | -18.5% |\n| Circulating / total supply | 3,319,369,204 / 6,861,485,400 |\n\n## Liquidity\nTotal reserves $3,531,849 across 20 pools; top pool share 45.3%; 24h volume/reserves 2.35\u00d7.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| JUP / SOL | meteora | $1,600,652 | $2,638,039 | -0.1% |\n| JUP / SOL | orca | $466,326 | $2,351,341 | +0.2% |\n| JUP / JitoSOL | meteora | $344,619 | $165,204 | +0.8% |\n| JUP / USDC | meteora | $196,531 | $531,506 | +0.5% |\n| JUP / bSOL | meteora | $181,250 | $44,740 | +9.1% |\n| JUP / SOL | meteora | $180,005 | $117,767 | +0.3% |\n| MET / JUP | meteora | $108,770 | $26,100 | +1.3% |\n| JUP / USDC | meteora | $88,059 | $6,867 | +0.8% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: unavailable (public RPC rate limit \u2014 see Risks & unknowns)\n- On-chain supply: 6,861,485,400 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** \u2014 mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** \u2014 freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** \u2014 Total pool reserves are $3,531,849 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** \u2014 Top pool holds 45.3% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[UNKNOWN] Holder concentration unavailable** \u2014 getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify. _(source: Solana RPC getTokenLargestAccounts)_\n- **[OK] Volatility within normal range for the class** \u2014 30d daily volatility is 5.1%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** \u2014 FDV/market cap = 2.07\u00d7. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Decentralized Exchange (DEX). SOL 7d: -4.2%. Category median 7d: -4.2%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Hyperliquid (HYPE) | $15,054,559,698 | -2.2% |\n| Uniswap (UNI) | $2,680,684,760 | -8.3% |\n| Aster (ASTER) | $1,027,043,739 | -21.5% |\n| Pump.fun (PUMP) | $910,025,631 | -2.3% |\n| Lighter (LIT) | $607,164,887 | -4.2% |\n\n## Why it moved (7d)\n- Token 7d return is -1.1% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.02 (correlation 0.66, n=30 daily returns), so the market-beta component explains about -4.3% of the move.\n- Residual (token-specific alpha) is +3.1% \u2014 the token outperformed what market beta alone predicts.\n- Category median 7d return is -4.2%; the token beat its category by +3.1%.\n- Volume signal: last-3d average volume is 1.09\u00d7 the 30d mean (z-score 0.42) \u2014 volume was broadly in line with the 30d baseline.\n- DEX turnover: 24h volume $8,302,174 equals 2.35\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 403 for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN | 2026-12-04T04:04:23.485Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana | 2026-12-04T04:04:23.497Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=30 | 2026-12-04T04:04:23.549Z |\n| SOL 30d benchmark series | https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=30 | 2026-12-04T04:04:23.566Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?page=1 | 2026-12-04T04:04:23.578Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T04:04:23.580Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-exchange&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T04:04:40.407Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
+      "markdown": "# Token Due Diligence Memo — Jupiter (JUP)\n\n- **Risk rating:** Moderate (score 2)\n- **Generated:** 2026-12-04T05:56:53.798Z\n- **Solana mint:** `JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN`\n- **CoinGecko id:** jupiter-exchange-solana\n\n## Executive summary\nJupiter (JUP) — risk rating Moderate (score 2). Price $0.2339, market cap $776,386,712, 7d -1.1% vs SOL -4.2%. DEX reserves $3,531,849 across 20 pools. High-severity flags: top-10 holder concentration > 50%. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.2339 |\n| Market cap | $776,386,712 |\n| FDV | $1,604,873,043 |\n| 24h volume (DEX) | $8,302,174 |\n| 7d change | -1.1% |\n| 30d change | -11.5% |\n| Daily volatility (30d) | 5.1% |\n| Max drawdown (30d) | -18.5% |\n| Circulating / total supply | 3,319,369,204 / 6,861,485,400 |\n\n## Liquidity\nTotal reserves $3,531,849 across 20 pools; top pool share 45.3%; 24h volume/reserves 2.35×.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| JUP / SOL | meteora | $1,600,652 | $2,638,039 | -0.1% |\n| JUP / SOL | orca | $466,326 | $2,351,341 | +0.2% |\n| JUP / JitoSOL | meteora | $344,619 | $165,204 | +0.8% |\n| JUP / USDC | meteora | $196,531 | $531,506 | +0.5% |\n| JUP / bSOL | meteora | $181,250 | $44,740 | +9.1% |\n| JUP / SOL | meteora | $180,005 | $117,767 | +0.3% |\n| MET / JUP | meteora | $108,770 | $26,100 | +1.3% |\n| JUP / USDC | meteora | $88,059 | $6,867 | +0.8% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: 64.6% of supply\n- On-chain supply: 6,861,485,400 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** — mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** — freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** — Total pool reserves are $3,531,849 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** — Top pool holds 45.3% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[HIGH] Top-10 holder concentration > 50%** — Top 10 holders hold 64.6% of supply. _(source: CoinGecko /onchain top_holders)_\n- **[OK] Volatility within normal range for the class** — 30d daily volatility is 5.1%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** — FDV/market cap = 2.07×. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Decentralized Exchange (DEX). SOL 7d: -4.2%. Category median 7d: -4.2%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Hyperliquid (HYPE) | $15,054,559,698 | -2.2% |\n| Uniswap (UNI) | $2,680,684,760 | -8.3% |\n| Aster (ASTER) | $1,027,043,739 | -21.5% |\n| Pump.fun (PUMP) | $910,025,631 | -2.3% |\n| Lighter (LIT) | $607,164,887 | -4.2% |\n\n## Why it moved (7d)\n- Token 7d return is -1.1% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.02 (correlation 0.66, n=30 daily returns), so the market-beta component explains about -4.3% of the move.\n- Residual (token-specific alpha) is +3.1% — the token outperformed what market beta alone predicts.\n- Category median 7d return is -4.2%; the token beat its category by +3.1%.\n- Volume signal: last-3d average volume is 1.09× the 30d mean (z-score 0.42) — volume was broadly in line with the 30d baseline.\n- DEX turnover: 24h volume $8,302,174 equals 2.35× total reserves — very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN | 2026-12-04T05:56:53.802Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana | 2026-12-04T05:56:53.810Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=30 | 2026-12-04T05:56:53.836Z |\n| SOL 30d benchmark series | https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=30 | 2026-12-04T05:56:53.848Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?page=1 | 2026-12-04T05:56:53.855Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T05:56:53.856Z |\n| Top-10 holder concentration | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders | 2026-12-04T05:56:54.531Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-exchange&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T05:56:54.551Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
     },
     {
-      "generatedAt": "2026-12-04T04:04:40.411Z",
+      "generatedAt": "2026-12-04T05:56:54.555Z",
       "input": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "token": {
         "name": "Bonk",
@@ -1692,12 +1739,12 @@
         "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
         "coingeckoId": "bonk",
         "image": "https://coin-images.coingecko.com/coins/images/28600/small/bonk.jpg?1696527587",
-        "priceUsd": 2.04e-06,
+        "priceUsd": 0.00000204,
         "marketCapUsd": 179271806,
         "fdvUsd": 179271806,
         "circulatingSupply": 87994263585992.4,
         "totalSupply": 87994263585992.4,
-        "athUsd": 5.825e-05,
+        "athUsd": 0.00005825,
         "categories": [
           "BNB Chain Ecosystem",
           "Solana Ecosystem",
@@ -1891,7 +1938,7 @@
             "createdAt": "2026-04-01T09:46:49Z"
           },
           {
-            "name": "\u67f4\u72ac\u8c93 / Bonk",
+            "name": "柴犬貓 / Bonk",
             "address": "BRCHrSjvhzrsXUN6E2YrEH6kaDuDSHXJAWofwrNs271e",
             "dex": "letsbonk-fun",
             "reserveUsd": 2104.0098,
@@ -1914,14 +1961,57 @@
         "volume24hUsd": 1069949.5012745175,
         "topPoolSharePct": 25.740126632421372,
         "volumeToReserve": 1.3551423605355926,
-        "oldestPoolAgeDays": 1428.8248876388889
+        "oldestPoolAgeDays": 1428.9027728356482
       },
       "control": {
         "mintAuthority": null,
         "freezeAuthority": null,
         "decimals": 5,
         "supplyUi": 87994263572814.22,
-        "top10SharePct": null
+        "top10SharePct": 40.6466,
+        "topAccounts": [
+          {
+            "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+            "percentage": 10.3951
+          },
+          {
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "percentage": 9.4858
+          },
+          {
+            "address": "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
+            "percentage": 4.8411
+          },
+          {
+            "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+            "percentage": 2.9436
+          },
+          {
+            "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+            "percentage": 2.9297
+          },
+          {
+            "address": "DDrxSAP14UxBJ9Xz2EaqM9WSTuavX6SuBNtsDpiVhGr6",
+            "percentage": 2.5062
+          },
+          {
+            "address": "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
+            "percentage": 2.4494
+          },
+          {
+            "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+            "percentage": 2.0249
+          },
+          {
+            "address": "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
+            "percentage": 1.7599
+          },
+          {
+            "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+            "percentage": 1.3109
+          }
+        ],
+        "top10Source": "CoinGecko /onchain top_holders"
       },
       "peers": [
         {
@@ -1937,7 +2027,7 @@
           "name": "Shiba Inu",
           "symbol": "SHIB",
           "marketCapUsd": 2050727441,
-          "priceUsd": 3.48e-06,
+          "priceUsd": 0.00000348,
           "change7d": -5.2325
         },
         {
@@ -1953,13 +2043,13 @@
           "name": "Pepe",
           "symbol": "PEPE",
           "marketCapUsd": 1383730305,
-          "priceUsd": 3.29e-06,
+          "priceUsd": 0.00000329,
           "change7d": -8.0525
         },
         {
           "id": "bianrensheng",
-          "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-          "symbol": "\u5e01\u5b89\u4eba\u751f",
+          "name": "币安人生 (BinanceLife)",
+          "symbol": "币安人生",
           "marketCapUsd": 443964835,
           "priceUsd": 0.444064,
           "change7d": -2.7242
@@ -1991,36 +2081,40 @@
         {
           "figure": "Token identity, FDV, reserves (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-          "fetchedAt": "2026-12-04T04:04:41.581Z"
+          "fetchedAt": "2026-12-04T05:56:54.556Z"
         },
         {
           "figure": "Price, market cap, FDV, supply, categories",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bonk",
-          "fetchedAt": "2026-12-04T04:04:42.764Z"
+          "fetchedAt": "2026-12-04T05:56:54.559Z"
         },
         {
           "figure": "30d price/volume series, volatility, drawdown",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T04:04:43.983Z"
+          "fetchedAt": "2026-12-04T05:56:54.564Z"
         },
         {
           "figure": "Pool reserves, DEX volume, pool age (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?page=1",
-          "fetchedAt": "2026-12-04T04:04:45.292Z"
+          "fetchedAt": "2026-12-04T05:56:54.573Z"
         },
         {
           "figure": "Mint/freeze authority, on-chain supply",
           "endpoint": "Solana RPC getAccountInfo (api.mainnet-beta.solana.com)",
-          "fetchedAt": "2026-12-04T04:04:45.778Z"
+          "fetchedAt": "2026-12-04T05:56:54.574Z"
+        },
+        {
+          "figure": "Top-10 holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+          "fetchedAt": "2026-12-04T05:56:55.394Z"
         },
         {
           "figure": "Category peer market caps & 7d changes",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d",
-          "fetchedAt": "2026-12-04T04:04:57.454Z"
+          "fetchedAt": "2026-12-04T05:56:55.403Z"
         }
       ],
       "unknowns": [
-        "Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 403 for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.",
         "This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.",
         "Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration."
       ],
@@ -2037,583 +2131,583 @@
       "priceSeries": [
         [
           1793764800000,
-          2.81668975960311e-06
+          0.00000281668975960311
         ],
         [
           1793782800000,
-          3.0725154643862652e-06
+          0.0000030725154643862652
         ],
         [
           1793800800000,
-          3.024271742378077e-06
+          0.000003024271742378077
         ],
         [
           1793818800000,
-          3.046289161873512e-06
+          0.000003046289161873512
         ],
         [
           1793836800000,
-          3.03504614878287e-06
+          0.00000303504614878287
         ],
         [
           1793854800000,
-          3.025831976700878e-06
+          0.000003025831976700878
         ],
         [
           1793872800000,
-          3.055514564712954e-06
+          0.000003055514564712954
         ],
         [
           1793890800000,
-          2.921759068265765e-06
+          0.000002921759068265765
         ],
         [
           1793908800000,
-          2.863831632519134e-06
+          0.000002863831632519134
         ],
         [
           1793926800000,
-          2.8903960559588067e-06
+          0.0000028903960559588067
         ],
         [
           1793944800000,
-          2.8609488898625262e-06
+          0.0000028609488898625262
         ],
         [
           1793962800000,
-          2.9124934951929396e-06
+          0.0000029124934951929396
         ],
         [
           1793980800000,
-          2.9135331726299293e-06
+          0.0000029135331726299293
         ],
         [
           1793998800000,
-          2.8749941330574684e-06
+          0.0000028749941330574684
         ],
         [
           1794016800000,
-          2.8209060797758463e-06
+          0.0000028209060797758463
         ],
         [
           1794034800000,
-          2.8265512377734497e-06
+          0.0000028265512377734497
         ],
         [
           1794052800000,
-          2.7956426491661387e-06
+          0.0000027956426491661387
         ],
         [
           1794070800000,
-          2.796414564614789e-06
+          0.000002796414564614789
         ],
         [
           1794088800000,
-          2.7821668654758887e-06
+          0.0000027821668654758887
         ],
         [
           1794106800000,
-          2.7728523759644824e-06
+          0.0000027728523759644824
         ],
         [
           1794124800000,
-          2.7887088105025024e-06
+          0.0000027887088105025024
         ],
         [
           1794142800000,
-          2.7888263735621285e-06
+          0.0000027888263735621285
         ],
         [
           1794160800000,
-          2.772356165755224e-06
+          0.000002772356165755224
         ],
         [
           1794178800000,
-          2.679285853401771e-06
+          0.000002679285853401771
         ],
         [
           1794196800000,
-          2.740190513938147e-06
+          0.000002740190513938147
         ],
         [
           1794214800000,
-          2.732063575952356e-06
+          0.000002732063575952356
         ],
         [
           1794232800000,
-          2.8083317833853607e-06
+          0.0000028083317833853607
         ],
         [
           1794250800000,
-          2.830221384585981e-06
+          0.000002830221384585981
         ],
         [
           1794268800000,
-          2.7883359190234683e-06
+          0.0000027883359190234683
         ],
         [
           1794286800000,
-          2.8249951820183558e-06
+          0.0000028249951820183558
         ],
         [
           1794304800000,
-          2.8222666759347983e-06
+          0.0000028222666759347983
         ],
         [
           1794322800000,
-          2.837799820284453e-06
+          0.000002837799820284453
         ],
         [
           1794340800000,
-          2.7975173124863392e-06
+          0.0000027975173124863392
         ],
         [
           1794358800000,
-          2.8186851696686585e-06
+          0.0000028186851696686585
         ],
         [
           1794376800000,
-          2.8318105476184602e-06
+          0.0000028318105476184602
         ],
         [
           1794394800000,
-          2.829704487842425e-06
+          0.000002829704487842425
         ],
         [
           1794412800000,
-          2.8439228297290054e-06
+          0.0000028439228297290054
         ],
         [
           1794430800000,
-          2.821803426781768e-06
+          0.000002821803426781768
         ],
         [
           1794448800000,
-          2.7133502562229625e-06
+          0.0000027133502562229625
         ],
         [
           1794466800000,
-          2.6625505887093076e-06
+          0.0000026625505887093076
         ],
         [
           1794484800000,
-          2.6620795928306314e-06
+          0.0000026620795928306314
         ],
         [
           1794502800000,
-          2.6372602586247573e-06
+          0.0000026372602586247573
         ],
         [
           1794520800000,
-          2.722968384829853e-06
+          0.000002722968384829853
         ],
         [
           1794538800000,
-          2.6812408613095627e-06
+          0.0000026812408613095627
         ],
         [
           1794556800000,
-          2.6838108302975675e-06
+          0.0000026838108302975675
         ],
         [
           1794574800000,
-          2.690163850485219e-06
+          0.000002690163850485219
         ],
         [
           1794592800000,
-          2.725604030142881e-06
+          0.000002725604030142881
         ],
         [
           1794610800000,
-          2.685728850619715e-06
+          0.000002685728850619715
         ],
         [
           1794628800000,
-          2.619916745349661e-06
+          0.000002619916745349661
         ],
         [
           1794646800000,
-          2.5877166152946455e-06
+          0.0000025877166152946455
         ],
         [
           1794664800000,
-          2.555735823439161e-06
+          0.000002555735823439161
         ],
         [
           1794682800000,
-          2.413495056295074e-06
+          0.000002413495056295074
         ],
         [
           1794700800000,
-          2.3013226692506115e-06
+          0.0000023013226692506115
         ],
         [
           1794718800000,
-          2.3469282476886234e-06
+          0.0000023469282476886234
         ],
         [
           1794736800000,
-          2.3959637352132756e-06
+          0.0000023959637352132756
         ],
         [
           1794754800000,
-          2.378159661583537e-06
+          0.000002378159661583537
         ],
         [
           1794772800000,
-          2.374850855110808e-06
+          0.000002374850855110808
         ],
         [
           1794790800000,
-          2.3486021462133797e-06
+          0.0000023486021462133797
         ],
         [
           1794808800000,
-          2.3263708089138218e-06
+          0.0000023263708089138218
         ],
         [
           1794826800000,
-          2.3128565548226702e-06
+          0.0000023128565548226702
         ],
         [
           1794844800000,
-          2.3057605233869057e-06
+          0.0000023057605233869057
         ],
         [
           1794862800000,
-          2.339691513783677e-06
+          0.000002339691513783677
         ],
         [
           1794880800000,
-          2.3323527352449857e-06
+          0.0000023323527352449857
         ],
         [
           1794898800000,
-          2.3751187502141053e-06
+          0.0000023751187502141053
         ],
         [
           1794916800000,
-          2.3936292825703504e-06
+          0.0000023936292825703504
         ],
         [
           1794934800000,
-          2.320146568113819e-06
+          0.000002320146568113819
         ],
         [
           1794952800000,
-          2.367044951001008e-06
+          0.000002367044951001008
         ],
         [
           1794970800000,
-          2.361085863474709e-06
+          0.000002361085863474709
         ],
         [
           1794988800000,
-          2.382311918116728e-06
+          0.000002382311918116728
         ],
         [
           1795006800000,
-          2.354176640050179e-06
+          0.000002354176640050179
         ],
         [
           1795024800000,
-          2.327058647918702e-06
+          0.000002327058647918702
         ],
         [
           1795042800000,
-          2.301434433406547e-06
+          0.000002301434433406547
         ],
         [
           1795060800000,
-          2.3687560968435127e-06
+          0.0000023687560968435127
         ],
         [
           1795078800000,
-          2.3630983416260117e-06
+          0.0000023630983416260117
         ],
         [
           1795096800000,
-          2.380826805941036e-06
+          0.000002380826805941036
         ],
         [
           1795114800000,
-          2.332454624499695e-06
+          0.000002332454624499695
         ],
         [
           1795132800000,
-          2.30088883951779e-06
+          0.00000230088883951779
         ],
         [
           1795150800000,
-          2.217901330123697e-06
+          0.000002217901330123697
         ],
         [
           1795168800000,
-          2.197478488179079e-06
+          0.000002197478488179079
         ],
         [
           1795186800000,
-          2.1414831237203694e-06
+          0.0000021414831237203694
         ],
         [
           1795204800000,
-          2.065886025278001e-06
+          0.000002065886025278001
         ],
         [
           1795222800000,
-          2.086804574099216e-06
+          0.000002086804574099216
         ],
         [
           1795240800000,
-          1.9758182858341626e-06
+          0.0000019758182858341626
         ],
         [
           1795258800000,
-          1.9939798110235247e-06
+          0.0000019939798110235247
         ],
         [
           1795276800000,
-          2.035336513057259e-06
+          0.000002035336513057259
         ],
         [
           1795294800000,
-          2.03874961855529e-06
+          0.00000203874961855529
         ],
         [
           1795312800000,
-          2.034090084882543e-06
+          0.000002034090084882543
         ],
         [
           1795330800000,
-          2.022033107744147e-06
+          0.000002022033107744147
         ],
         [
           1795348800000,
-          2.0820424771546563e-06
+          0.0000020820424771546563
         ],
         [
           1795366800000,
-          2.0836831360010968e-06
+          0.0000020836831360010968
         ],
         [
           1795384800000,
-          2.061520723514134e-06
+          0.000002061520723514134
         ],
         [
           1795402800000,
-          2.0496067990427743e-06
+          0.0000020496067990427743
         ],
         [
           1795420800000,
-          2.1483820276242245e-06
+          0.0000021483820276242245
         ],
         [
           1795438800000,
-          2.160806109693448e-06
+          0.000002160806109693448
         ],
         [
           1795456800000,
-          2.198393677520537e-06
+          0.000002198393677520537
         ],
         [
           1795474800000,
-          2.1548829155111427e-06
+          0.0000021548829155111427
         ],
         [
           1795492800000,
-          2.191143376449751e-06
+          0.000002191143376449751
         ],
         [
           1795510800000,
-          2.1999653949054034e-06
+          0.0000021999653949054034
         ],
         [
           1795528800000,
-          2.1369137773207054e-06
+          0.0000021369137773207054
         ],
         [
           1795546800000,
-          2.1262847485435686e-06
+          0.0000021262847485435686
         ],
         [
           1795564800000,
-          2.104548805080864e-06
+          0.000002104548805080864
         ],
         [
           1795582800000,
-          2.0816446214919094e-06
+          0.0000020816446214919094
         ],
         [
           1795600800000,
-          2.0520763465857756e-06
+          0.0000020520763465857756
         ],
         [
           1795618800000,
-          2.0331873533334113e-06
+          0.0000020331873533334113
         ],
         [
           1795636800000,
-          2.13242534970962e-06
+          0.00000213242534970962
         ],
         [
           1795654800000,
-          2.1555848533658333e-06
+          0.0000021555848533658333
         ],
         [
           1795672800000,
-          2.192446223339784e-06
+          0.000002192446223339784
         ],
         [
           1795690800000,
-          2.197174176448839e-06
+          0.000002197174176448839
         ],
         [
           1795708800000,
-          2.1936617848769753e-06
+          0.0000021936617848769753
         ],
         [
           1795726800000,
-          2.192482332605155e-06
+          0.000002192482332605155
         ],
         [
           1795744800000,
-          2.1736087865798836e-06
+          0.0000021736087865798836
         ],
         [
           1795762800000,
-          2.1918102876186463e-06
+          0.0000021918102876186463
         ],
         [
           1795780800000,
-          2.20942758762018e-06
+          0.00000220942758762018
         ],
         [
           1795798800000,
-          2.1605018981253602e-06
+          0.0000021605018981253602
         ],
         [
           1795816800000,
-          2.1729193206229196e-06
+          0.0000021729193206229196
         ],
         [
           1795834800000,
-          2.1539760279998915e-06
+          0.0000021539760279998915
         ],
         [
           1795852800000,
-          2.108224642452469e-06
+          0.000002108224642452469
         ],
         [
           1795870800000,
-          2.0878817952110866e-06
+          0.0000020878817952110866
         ],
         [
           1795888800000,
-          2.065817613971378e-06
+          0.000002065817613971378
         ],
         [
           1795906800000,
-          2.075709428409682e-06
+          0.000002075709428409682
         ],
         [
           1795924800000,
-          2.0527379538944344e-06
+          0.0000020527379538944344
         ],
         [
           1795942800000,
-          2.0300994451772046e-06
+          0.0000020300994451772046
         ],
         [
           1795960800000,
-          2.0779457905614383e-06
+          0.0000020779457905614383
         ],
         [
           1795978800000,
-          2.1128986775176e-06
+          0.0000021128986775176
         ],
         [
           1795996800000,
-          2.0656300493480368e-06
+          0.0000020656300493480368
         ],
         [
           1796014800000,
-          2.082099600279485e-06
+          0.000002082099600279485
         ],
         [
           1796032800000,
-          2.080948358307617e-06
+          0.000002080948358307617
         ],
         [
           1796050800000,
-          2.076110373216158e-06
+          0.000002076110373216158
         ],
         [
           1796068800000,
-          2.0750384912425576e-06
+          0.0000020750384912425576
         ],
         [
           1796086800000,
-          2.1453867094292706e-06
+          0.0000021453867094292706
         ],
         [
           1796104800000,
-          2.1875236962546814e-06
+          0.0000021875236962546814
         ],
         [
           1796122800000,
-          2.182684831479125e-06
+          0.000002182684831479125
         ],
         [
           1796140800000,
-          2.200900323531424e-06
+          0.000002200900323531424
         ],
         [
           1796158800000,
-          2.170154274436741e-06
+          0.000002170154274436741
         ],
         [
           1796176800000,
-          2.1168753489280347e-06
+          0.0000021168753489280347
         ],
         [
           1796194800000,
-          2.151112529727498e-06
+          0.000002151112529727498
         ],
         [
           1796212800000,
-          2.1810499086008586e-06
+          0.0000021810499086008586
         ],
         [
           1796230800000,
-          2.1735775097208524e-06
+          0.0000021735775097208524
         ],
         [
           1796248800000,
-          2.1323879207410847e-06
+          0.0000021323879207410847
         ],
         [
           1796266800000,
-          2.125131793679458e-06
+          0.000002125131793679458
         ],
         [
           1796284800000,
-          2.055402401836139e-06
+          0.000002055402401836139
         ],
         [
           1796302800000,
-          1.987381545406835e-06
+          0.000001987381545406835
         ],
         [
           1796320800000,
-          2.054440684820008e-06
+          0.000002054440684820008
         ],
         [
           1796338800000,
-          2.0837469054461473e-06
+          0.0000020837469054461473
         ],
         [
           1796357010000,
-          2.0371502388558157e-06
+          0.0000020371502388558157
         ]
       ],
       "volumeSeries": [
@@ -3210,10 +3304,10 @@
         "lines": [
           "Token 7d return is -6.5% vs SOL -4.2% over the same window.",
           "Estimated 30d beta to SOL is 1.21 (correlation 0.85, n=30 daily returns), so the market-beta component explains about -5.1% of the move.",
-          "Residual (token-specific alpha) is -1.5% \u2014 the move is mostly explained by the broader market.",
+          "Residual (token-specific alpha) is -1.5% — the move is mostly explained by the broader market.",
           "Category median 7d return is -5.2%; the token lagged its category by -1.3%.",
-          "Volume signal: last-3d average volume is 1.28\u00d7 the 30d mean (z-score 1.06) \u2014 unusually heavy trading accompanied the move.",
-          "DEX turnover: 24h volume $1,069,950 equals 1.36\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "Volume signal: last-3d average volume is 1.28× the 30d mean (z-score 1.06) — unusually heavy trading accompanied the move.",
+          "DEX turnover: 24h volume $1,069,950 equals 1.36× total reserves — very high churn relative to depth, consistent with speculative flow."
         ]
       },
       "flags": [
@@ -3242,10 +3336,10 @@
           "source": "CoinGecko /onchain pools"
         },
         {
-          "severity": "unknown",
-          "title": "Holder concentration unavailable",
-          "evidence": "getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify.",
-          "source": "Solana RPC getTokenLargestAccounts"
+          "severity": "medium",
+          "title": "Top-10 holder concentration elevated",
+          "evidence": "Top 10 holders hold 40.6% of supply.",
+          "source": "CoinGecko /onchain top_holders"
         },
         {
           "severity": "ok",
@@ -3256,15 +3350,15 @@
         {
           "severity": "ok",
           "title": "FDV close to market cap",
-          "evidence": "FDV/market cap = 1.00\u00d7.",
+          "evidence": "FDV/market cap = 1.00×.",
           "source": "CoinGecko coin detail"
         }
       ],
       "rating": {
-        "score": 0.5,
+        "score": 1,
         "rating": "Low"
       },
-      "summary": "Bonk (BONK) \u2014 risk rating Low (score 0.5). Price $0.00000204, market cap $179,271,806, 7d -6.5% vs SOL -4.2%. DEX reserves $789,548 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.",
+      "summary": "Bonk (BONK) — risk rating Low (score 1). Price $0.00000204, market cap $179,271,806, 7d -6.5% vs SOL -4.2%. DEX reserves $789,548 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.",
       "qa": [
         {
           "q": "Can the team mint more tokens?",
@@ -3280,15 +3374,15 @@
         },
         {
           "q": "How concentrated are the largest holders?",
-          "a": "Unavailable in this run: getTokenLargestAccounts is heavily rate-limited on public RPC endpoints. This memo does not assume concentration is low \u2014 re-run with a dedicated RPC (SOLANA_RPC_URL, e.g. a free Helius key) to verify."
+          "a": "The top 10 holders hold 40.6% of total supply (87,994,263,572,814 tokens). Note: holders include pool/treasury accounts, so this is an upper bound on whale concentration. Evidence: CoinGecko /onchain top_holders."
         },
         {
           "q": "Why did it move over the last 7 days?",
-          "a": "Token 7d return is -6.5% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.21 (correlation 0.85, n=30 daily returns), so the market-beta component explains about -5.1% of the move. Residual (token-specific alpha) is -1.5% \u2014 the move is mostly explained by the broader market. Category median 7d return is -5.2%; the token lagged its category by -1.3%. Volume signal: last-3d average volume is 1.28\u00d7 the 30d mean (z-score 1.06) \u2014 unusually heavy trading accompanied the move. DEX turnover: 24h volume $1,069,950 equals 1.36\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "a": "Token 7d return is -6.5% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.21 (correlation 0.85, n=30 daily returns), so the market-beta component explains about -5.1% of the move. Residual (token-specific alpha) is -1.5% — the move is mostly explained by the broader market. Category median 7d return is -5.2%; the token lagged its category by -1.3%. Volume signal: last-3d average volume is 1.28× the 30d mean (z-score 1.06) — unusually heavy trading accompanied the move. DEX turnover: 24h volume $1,069,950 equals 1.36× total reserves — very high churn relative to depth, consistent with speculative flow."
         },
         {
           "q": "What is the single biggest risk?",
-          "a": "No high/medium flags triggered in this run; residual risk is mainly general market volatility. See Security flags for the full checklist."
+          "a": "Top-10 holder concentration elevated. Top 10 holders hold 40.6% of supply. Overall risk rating: Low (score 1)."
         }
       ],
       "steps": [
@@ -3297,78 +3391,78 @@
           "label": "Resolve token",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}",
           "status": "ok",
-          "ms": 1170,
+          "ms": 1,
           "summary": "Bonk (Bonk), CoinGecko id \"bonk\" via CoinGecko /onchain",
-          "fetchedAt": "2026-12-04T04:04:40.411Z"
+          "fetchedAt": "2026-12-04T05:56:54.555Z"
         },
         {
           "id": "cg-detail",
           "label": "CoinGecko coin detail",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bonk",
           "status": "ok",
-          "ms": 1183,
-          "summary": "Bonk \u00b7 mcap $179,271,806 \u00b7 categories: BNB Chain Ecosystem, Solana Ecosystem, Polygon Ecosystem",
-          "fetchedAt": "2026-12-04T04:04:41.581Z"
+          "ms": 3,
+          "summary": "Bonk · mcap $179,271,806 · categories: BNB Chain Ecosystem, Solana Ecosystem, Polygon Ecosystem",
+          "fetchedAt": "2026-12-04T05:56:54.556Z"
         },
         {
           "id": "chart",
           "label": "Price & volume history (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?days=30",
           "status": "ok",
-          "ms": 1220,
-          "summary": "7d -6.5% \u00b7 30d -33.6% \u00b7 vol 4.7%/day",
-          "fetchedAt": "2026-12-04T04:04:42.764Z"
+          "ms": 8,
+          "summary": "7d -6.5% · 30d -33.6% · vol 4.7%/day",
+          "fetchedAt": "2026-12-04T05:56:54.559Z"
         },
         {
           "id": "sol-chart",
           "label": "SOL benchmark (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?days=30",
           "status": "ok",
-          "ms": 1,
+          "ms": 3,
           "summary": "SOL 7d -4.2%",
-          "fetchedAt": "2026-12-04T04:04:43.985Z"
+          "fetchedAt": "2026-12-04T05:56:54.567Z"
         },
         {
           "id": "pools",
           "label": "DEX liquidity pools",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}/pools",
           "status": "ok",
-          "ms": 1307,
-          "summary": "20 pools \u00b7 reserves $789,548 \u00b7 top pool 25.7%",
-          "fetchedAt": "2026-12-04T04:04:43.986Z"
+          "ms": 3,
+          "summary": "20 pools · reserves $789,548 · top pool 25.7%",
+          "fetchedAt": "2026-12-04T05:56:54.570Z"
         },
         {
           "id": "mint",
           "label": "Mint / freeze authority (RPC)",
           "endpoint": "Solana RPC getAccountInfo",
           "status": "ok",
-          "ms": 487,
-          "summary": "mintAuthority renounced \u00b7 freezeAuthority none \u00b7 supply 87,994,263,572,814",
-          "fetchedAt": "2026-12-04T04:04:45.293Z"
+          "ms": 1,
+          "summary": "mintAuthority renounced · freezeAuthority none · supply 87,994,263,572,814",
+          "fetchedAt": "2026-12-04T05:56:54.573Z"
         },
         {
           "id": "largest",
-          "label": "Top holder concentration (RPC)",
-          "endpoint": "Solana RPC getTokenLargestAccounts",
-          "status": "warn",
-          "ms": 11045,
-          "summary": "Unavailable (RPC rate limit) \u2014 memo flags this as unknown, not safe",
-          "fetchedAt": "2026-12-04T04:04:45.780Z"
+          "label": "Top holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{mint}/top_holders",
+          "status": "ok",
+          "ms": 820,
+          "summary": "Top 10 holders hold 40.6% of supply",
+          "fetchedAt": "2026-12-04T05:56:54.574Z"
         },
         {
           "id": "peers",
           "label": "Category peers",
-          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=\u2026",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=…",
           "status": "ok",
-          "ms": 629,
+          "ms": 9,
           "summary": "Meme: 5 peers loaded",
-          "fetchedAt": "2026-12-04T04:04:56.825Z"
+          "fetchedAt": "2026-12-04T05:56:55.394Z"
         }
       ],
-      "markdown": "# Token Due Diligence Memo \u2014 Bonk (BONK)\n\n- **Risk rating:** Low (score 0.5)\n- **Generated:** 2026-12-04T04:04:40.411Z\n- **Solana mint:** `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`\n- **CoinGecko id:** bonk\n\n## Executive summary\nBonk (BONK) \u2014 risk rating Low (score 0.5). Price $0.00000204, market cap $179,271,806, 7d -6.5% vs SOL -4.2%. DEX reserves $789,548 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.00000204 |\n| Market cap | $179,271,806 |\n| FDV | $179,271,806 |\n| 24h volume (DEX) | $1,069,950 |\n| 7d change | -6.5% |\n| 30d change | -33.6% |\n| Daily volatility (30d) | 4.7% |\n| Max drawdown (30d) | -34.1% |\n| Circulating / total supply | 87,994,263,585,992 / 87,994,263,572,814 |\n\n## Liquidity\nTotal reserves $789,548 across 20 pools; top pool share 25.7%; 24h volume/reserves 1.36\u00d7.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| Bonk / SOL | orca | $203,231 | $340,285 | -5.1% |\n| Bonk / USDC | meteora | $189,484 | $544,944 | -4.6% |\n| Bonk / SOL | orca | $89,269 | $1,385 | -5.2% |\n| Bonk / USDC | zerofi | $63,353 | $45,957 | -4.4% |\n| Bonk / SOL | orca | $52,119 | $9,722 | -4.7% |\n| Bonk / SOL | meteora | $46,429 | $18,438 | -4.1% |\n| Bonk / USDC | orca | $31,615 | $4,255 | -4.5% |\n| Bonk / SOL 0.25% | raydium-clmm | $20,970 | $7,502 | -4.7% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: unavailable (public RPC rate limit \u2014 see Risks & unknowns)\n- On-chain supply: 87,994,263,572,814 (decimals 5)\n\n## Security flags\n- **[OK] Mint authority renounced** \u2014 mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** \u2014 freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** \u2014 Total pool reserves are $789,548 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** \u2014 Top pool holds 25.7% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[UNKNOWN] Holder concentration unavailable** \u2014 getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify. _(source: Solana RPC getTokenLargestAccounts)_\n- **[OK] Volatility within normal range for the class** \u2014 30d daily volatility is 4.7%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** \u2014 FDV/market cap = 1.00\u00d7. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Meme. SOL 7d: -4.2%. Category median 7d: -5.2%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Dogecoin (DOGE) | $8,806,015,428 | -2.3% |\n| Shiba Inu (SHIB) | $2,050,727,441 | -5.2% |\n| MemeCore (M) | $1,479,553,343 | -23.4% |\n| Pepe (PEPE) | $1,383,730,305 | -8.1% |\n| \u5e01\u5b89\u4eba\u751f (BinanceLife) (\u5e01\u5b89\u4eba\u751f) | $443,964,835 | -2.7% |\n\n## Why it moved (7d)\n- Token 7d return is -6.5% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.21 (correlation 0.85, n=30 daily returns), so the market-beta component explains about -5.1% of the move.\n- Residual (token-specific alpha) is -1.5% \u2014 the move is mostly explained by the broader market.\n- Category median 7d return is -5.2%; the token lagged its category by -1.3%.\n- Volume signal: last-3d average volume is 1.28\u00d7 the 30d mean (z-score 1.06) \u2014 unusually heavy trading accompanied the move.\n- DEX turnover: 24h volume $1,069,950 equals 1.36\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 403 for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 | 2026-12-04T04:04:41.581Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/bonk | 2026-12-04T04:04:42.764Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=30 | 2026-12-04T04:04:43.983Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?page=1 | 2026-12-04T04:04:45.292Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T04:04:45.778Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T04:04:57.454Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
+      "markdown": "# Token Due Diligence Memo — Bonk (BONK)\n\n- **Risk rating:** Low (score 1)\n- **Generated:** 2026-12-04T05:56:54.555Z\n- **Solana mint:** `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`\n- **CoinGecko id:** bonk\n\n## Executive summary\nBonk (BONK) — risk rating Low (score 1). Price $0.00000204, market cap $179,271,806, 7d -6.5% vs SOL -4.2%. DEX reserves $789,548 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.00000204 |\n| Market cap | $179,271,806 |\n| FDV | $179,271,806 |\n| 24h volume (DEX) | $1,069,950 |\n| 7d change | -6.5% |\n| 30d change | -33.6% |\n| Daily volatility (30d) | 4.7% |\n| Max drawdown (30d) | -34.1% |\n| Circulating / total supply | 87,994,263,585,992 / 87,994,263,572,814 |\n\n## Liquidity\nTotal reserves $789,548 across 20 pools; top pool share 25.7%; 24h volume/reserves 1.36×.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| Bonk / SOL | orca | $203,231 | $340,285 | -5.1% |\n| Bonk / USDC | meteora | $189,484 | $544,944 | -4.6% |\n| Bonk / SOL | orca | $89,269 | $1,385 | -5.2% |\n| Bonk / USDC | zerofi | $63,353 | $45,957 | -4.4% |\n| Bonk / SOL | orca | $52,119 | $9,722 | -4.7% |\n| Bonk / SOL | meteora | $46,429 | $18,438 | -4.1% |\n| Bonk / USDC | orca | $31,615 | $4,255 | -4.5% |\n| Bonk / SOL 0.25% | raydium-clmm | $20,970 | $7,502 | -4.7% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: 40.6% of supply\n- On-chain supply: 87,994,263,572,814 (decimals 5)\n\n## Security flags\n- **[OK] Mint authority renounced** — mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** — freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** — Total pool reserves are $789,548 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** — Top pool holds 25.7% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[MEDIUM] Top-10 holder concentration elevated** — Top 10 holders hold 40.6% of supply. _(source: CoinGecko /onchain top_holders)_\n- **[OK] Volatility within normal range for the class** — 30d daily volatility is 4.7%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** — FDV/market cap = 1.00×. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Meme. SOL 7d: -4.2%. Category median 7d: -5.2%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Dogecoin (DOGE) | $8,806,015,428 | -2.3% |\n| Shiba Inu (SHIB) | $2,050,727,441 | -5.2% |\n| MemeCore (M) | $1,479,553,343 | -23.4% |\n| Pepe (PEPE) | $1,383,730,305 | -8.1% |\n| 币安人生 (BinanceLife) (币安人生) | $443,964,835 | -2.7% |\n\n## Why it moved (7d)\n- Token 7d return is -6.5% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.21 (correlation 0.85, n=30 daily returns), so the market-beta component explains about -5.1% of the move.\n- Residual (token-specific alpha) is -1.5% — the move is mostly explained by the broader market.\n- Category median 7d return is -5.2%; the token lagged its category by -1.3%.\n- Volume signal: last-3d average volume is 1.28× the 30d mean (z-score 1.06) — unusually heavy trading accompanied the move.\n- DEX turnover: 24h volume $1,069,950 equals 1.36× total reserves — very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 | 2026-12-04T05:56:54.556Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/bonk | 2026-12-04T05:56:54.559Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=30 | 2026-12-04T05:56:54.564Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?page=1 | 2026-12-04T05:56:54.573Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T05:56:54.574Z |\n| Top-10 holder concentration | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders | 2026-12-04T05:56:55.394Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T05:56:55.403Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
     },
     {
-      "generatedAt": "2026-12-04T04:04:57.456Z",
+      "generatedAt": "2026-12-04T05:56:55.406Z",
       "input": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "token": {
         "name": "Raydium",
@@ -3592,14 +3686,57 @@
         "volume24hUsd": 6843047.840570248,
         "topPoolSharePct": 42.2212170531893,
         "volumeToReserve": 0.5269552639500066,
-        "oldestPoolAgeDays": 1680.7610993171297
+        "oldestPoolAgeDays": 1680.83880125
       },
       "control": {
         "mintAuthority": null,
         "freezeAuthority": null,
         "decimals": 6,
         "supplyUi": 554997255.748236,
-        "top10SharePct": null
+        "top10SharePct": 82.83680000000001,
+        "topAccounts": [
+          {
+            "address": "8pFhUqCU7Fkxfg2DLytRDf7a9oK4XGtN92PrYwtVQc6G",
+            "percentage": 50.9304
+          },
+          {
+            "address": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+            "percentage": 16.0513
+          },
+          {
+            "address": "4qD717qKoj3Sm8YfHMSR7tSKjWn5An817nArA6nGdcUR",
+            "percentage": 8.1738
+          },
+          {
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "percentage": 2.8829
+          },
+          {
+            "address": "GThUX1Atko4tqhN2NaiTazWSeFWMuiUvfFnyJyUghFMJ",
+            "percentage": 1.5977
+          },
+          {
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "percentage": 0.8017
+          },
+          {
+            "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+            "percentage": 0.7786
+          },
+          {
+            "address": "1x1TSxjBcj4H6Qt9iWMfMrSX2DRqFEcJvAHk6P28dwU",
+            "percentage": 0.6191
+          },
+          {
+            "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+            "percentage": 0.5133
+          },
+          {
+            "address": "C5oqy6eer5yxbnbMsmZ7fAhRYqWhy1FJxGRfXwtXdBQA",
+            "percentage": 0.488
+          }
+        ],
+        "top10Source": "CoinGecko /onchain top_holders"
       },
       "peers": [
         {
@@ -3663,36 +3800,40 @@
         {
           "figure": "Token identity, FDV, reserves (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-          "fetchedAt": "2026-12-04T04:04:58.502Z"
+          "fetchedAt": "2026-12-04T05:56:55.406Z"
         },
         {
           "figure": "Price, market cap, FDV, supply, categories",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/raydium",
-          "fetchedAt": "2026-12-04T04:04:59.504Z"
+          "fetchedAt": "2026-12-04T05:56:55.417Z"
         },
         {
           "figure": "30d price/volume series, volatility, drawdown",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/raydium/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T04:05:00.671Z"
+          "fetchedAt": "2026-12-04T05:56:55.420Z"
         },
         {
           "figure": "Pool reserves, DEX volume, pool age (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?page=1",
-          "fetchedAt": "2026-12-04T04:05:01.981Z"
+          "fetchedAt": "2026-12-04T05:56:55.428Z"
         },
         {
           "figure": "Mint/freeze authority, on-chain supply",
           "endpoint": "Solana RPC getAccountInfo (api.mainnet-beta.solana.com)",
-          "fetchedAt": "2026-12-04T04:05:02.475Z"
+          "fetchedAt": "2026-12-04T05:56:55.428Z"
+        },
+        {
+          "figure": "Top-10 holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/top_holders",
+          "fetchedAt": "2026-12-04T05:56:56.492Z"
         },
         {
           "figure": "Category peer market caps & 7d changes",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-exchange&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d",
-          "fetchedAt": "2026-12-04T04:05:19.450Z"
+          "fetchedAt": "2026-12-04T05:56:56.493Z"
         }
       ],
       "unknowns": [
-        "Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 403 for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.",
         "This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.",
         "Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration."
       ],
@@ -4882,10 +5023,10 @@
         "lines": [
           "Token 7d return is -1.7% vs SOL -4.2% over the same window.",
           "Estimated 30d beta to SOL is 1.21 (correlation 0.83, n=30 daily returns), so the market-beta component explains about -5.0% of the move.",
-          "Residual (token-specific alpha) is +3.3% \u2014 the token outperformed what market beta alone predicts.",
+          "Residual (token-specific alpha) is +3.3% — the token outperformed what market beta alone predicts.",
           "Category median 7d return is -4.4%; the token beat its category by +2.7%.",
-          "Volume signal: last-3d average volume is 1.28\u00d7 the 30d mean (z-score 0.76) \u2014 volume was broadly in line with the 30d baseline.",
-          "DEX turnover: 24h volume $6,843,048 equals 0.53\u00d7 total reserves \u2014 turnover is moderate relative to depth."
+          "Volume signal: last-3d average volume is 1.28× the 30d mean (z-score 0.76) — volume was broadly in line with the 30d baseline.",
+          "DEX turnover: 24h volume $6,843,048 equals 0.53× total reserves — turnover is moderate relative to depth."
         ]
       },
       "flags": [
@@ -4914,10 +5055,10 @@
           "source": "CoinGecko /onchain pools"
         },
         {
-          "severity": "unknown",
-          "title": "Holder concentration unavailable",
-          "evidence": "getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify.",
-          "source": "Solana RPC getTokenLargestAccounts"
+          "severity": "high",
+          "title": "Top-10 holder concentration > 50%",
+          "evidence": "Top 10 holders hold 82.8% of supply.",
+          "source": "CoinGecko /onchain top_holders"
         },
         {
           "severity": "ok",
@@ -4928,15 +5069,15 @@
         {
           "severity": "ok",
           "title": "FDV close to market cap",
-          "evidence": "FDV/market cap = 2.06\u00d7.",
+          "evidence": "FDV/market cap = 2.06×.",
           "source": "CoinGecko coin detail"
         }
       ],
       "rating": {
-        "score": 0.5,
-        "rating": "Low"
+        "score": 2,
+        "rating": "Moderate"
       },
-      "summary": "Raydium (RAY) \u2014 risk rating Low (score 0.5). Price $1.27, market cap $343,512,196, 7d -1.7% vs SOL -4.2%. DEX reserves $12,986,013 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.",
+      "summary": "Raydium (RAY) — risk rating Moderate (score 2). Price $1.27, market cap $343,512,196, 7d -1.7% vs SOL -4.2%. DEX reserves $12,986,013 across 20 pools. High-severity flags: top-10 holder concentration > 50%. Mint authority renounced; freeze authority absent.",
       "qa": [
         {
           "q": "Can the team mint more tokens?",
@@ -4952,15 +5093,15 @@
         },
         {
           "q": "How concentrated are the largest holders?",
-          "a": "Unavailable in this run: getTokenLargestAccounts is heavily rate-limited on public RPC endpoints. This memo does not assume concentration is low \u2014 re-run with a dedicated RPC (SOLANA_RPC_URL, e.g. a free Helius key) to verify."
+          "a": "The top 10 holders hold 82.8% of total supply (554,997,256 tokens). Note: holders include pool/treasury accounts, so this is an upper bound on whale concentration. Evidence: CoinGecko /onchain top_holders."
         },
         {
           "q": "Why did it move over the last 7 days?",
-          "a": "Token 7d return is -1.7% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.21 (correlation 0.83, n=30 daily returns), so the market-beta component explains about -5.0% of the move. Residual (token-specific alpha) is +3.3% \u2014 the token outperformed what market beta alone predicts. Category median 7d return is -4.4%; the token beat its category by +2.7%. Volume signal: last-3d average volume is 1.28\u00d7 the 30d mean (z-score 0.76) \u2014 volume was broadly in line with the 30d baseline. DEX turnover: 24h volume $6,843,048 equals 0.53\u00d7 total reserves \u2014 turnover is moderate relative to depth."
+          "a": "Token 7d return is -1.7% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.21 (correlation 0.83, n=30 daily returns), so the market-beta component explains about -5.0% of the move. Residual (token-specific alpha) is +3.3% — the token outperformed what market beta alone predicts. Category median 7d return is -4.4%; the token beat its category by +2.7%. Volume signal: last-3d average volume is 1.28× the 30d mean (z-score 0.76) — volume was broadly in line with the 30d baseline. DEX turnover: 24h volume $6,843,048 equals 0.53× total reserves — turnover is moderate relative to depth."
         },
         {
           "q": "What is the single biggest risk?",
-          "a": "No high/medium flags triggered in this run; residual risk is mainly general market volatility. See Security flags for the full checklist."
+          "a": "Top-10 holder concentration > 50%. Top 10 holders hold 82.8% of supply. Overall risk rating: Moderate (score 2)."
         }
       ],
       "steps": [
@@ -4969,78 +5110,78 @@
           "label": "Resolve token",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}",
           "status": "ok",
-          "ms": 1046,
+          "ms": 0,
           "summary": "Raydium (RAY), CoinGecko id \"raydium\" via CoinGecko /onchain",
-          "fetchedAt": "2026-12-04T04:04:57.456Z"
+          "fetchedAt": "2026-12-04T05:56:55.406Z"
         },
         {
           "id": "cg-detail",
           "label": "CoinGecko coin detail",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/raydium",
           "status": "ok",
-          "ms": 1002,
-          "summary": "Raydium \u00b7 mcap $343,512,196 \u00b7 categories: Decentralized Exchange (DEX), Exchange-based Tokens, Decentralized Finance (DeFi)",
-          "fetchedAt": "2026-12-04T04:04:58.503Z"
+          "ms": 11,
+          "summary": "Raydium · mcap $343,512,196 · categories: Decentralized Exchange (DEX), Exchange-based Tokens, Decentralized Finance (DeFi)",
+          "fetchedAt": "2026-12-04T05:56:55.406Z"
         },
         {
           "id": "chart",
           "label": "Price & volume history (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/raydium/market_chart?days=30",
           "status": "ok",
-          "ms": 1170,
-          "summary": "7d -1.7% \u00b7 30d -27.6% \u00b7 vol 4.7%/day",
-          "fetchedAt": "2026-12-04T04:04:59.505Z"
+          "ms": 5,
+          "summary": "7d -1.7% · 30d -27.6% · vol 4.7%/day",
+          "fetchedAt": "2026-12-04T05:56:55.417Z"
         },
         {
           "id": "sol-chart",
           "label": "SOL benchmark (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?days=30",
           "status": "ok",
-          "ms": 6,
+          "ms": 2,
           "summary": "SOL 7d -4.2%",
-          "fetchedAt": "2026-12-04T04:05:00.675Z"
+          "fetchedAt": "2026-12-04T05:56:55.422Z"
         },
         {
           "id": "pools",
           "label": "DEX liquidity pools",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}/pools",
           "status": "ok",
-          "ms": 1300,
-          "summary": "20 pools \u00b7 reserves $12,986,013 \u00b7 top pool 42.2%",
-          "fetchedAt": "2026-12-04T04:05:00.681Z"
+          "ms": 4,
+          "summary": "20 pools · reserves $12,986,013 · top pool 42.2%",
+          "fetchedAt": "2026-12-04T05:56:55.424Z"
         },
         {
           "id": "mint",
           "label": "Mint / freeze authority (RPC)",
           "endpoint": "Solana RPC getAccountInfo",
           "status": "ok",
-          "ms": 493,
-          "summary": "mintAuthority renounced \u00b7 freezeAuthority none \u00b7 supply 554,997,256",
-          "fetchedAt": "2026-12-04T04:05:01.982Z"
+          "ms": 0,
+          "summary": "mintAuthority renounced · freezeAuthority none · supply 554,997,256",
+          "fetchedAt": "2026-12-04T05:56:55.428Z"
         },
         {
           "id": "largest",
-          "label": "Top holder concentration (RPC)",
-          "endpoint": "Solana RPC getTokenLargestAccounts",
-          "status": "warn",
-          "ms": 16974,
-          "summary": "Unavailable (RPC rate limit) \u2014 memo flags this as unknown, not safe",
-          "fetchedAt": "2026-12-04T04:05:02.475Z"
+          "label": "Top holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{mint}/top_holders",
+          "status": "ok",
+          "ms": 1064,
+          "summary": "Top 10 holders hold 82.8% of supply",
+          "fetchedAt": "2026-12-04T05:56:55.428Z"
         },
         {
           "id": "peers",
           "label": "Category peers",
-          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=\u2026",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=…",
           "status": "ok",
           "ms": 1,
           "summary": "Decentralized Exchange (DEX): 5 peers loaded",
-          "fetchedAt": "2026-12-04T04:05:19.449Z"
+          "fetchedAt": "2026-12-04T05:56:56.492Z"
         }
       ],
-      "markdown": "# Token Due Diligence Memo \u2014 Raydium (RAY)\n\n- **Risk rating:** Low (score 0.5)\n- **Generated:** 2026-12-04T04:04:57.456Z\n- **Solana mint:** `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R`\n- **CoinGecko id:** raydium\n\n## Executive summary\nRaydium (RAY) \u2014 risk rating Low (score 0.5). Price $1.27, market cap $343,512,196, 7d -1.7% vs SOL -4.2%. DEX reserves $12,986,013 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $1.27 |\n| Market cap | $343,512,196 |\n| FDV | $706,200,388 |\n| 24h volume (DEX) | $6,843,048 |\n| 7d change | -1.7% |\n| 30d change | -27.6% |\n| Daily volatility (30d) | 4.7% |\n| Max drawdown (30d) | -30.6% |\n| Circulating / total supply | 269,963,496 / 554,997,256 |\n\n## Liquidity\nTotal reserves $12,986,013 across 20 pools; top pool share 42.2%; 24h volume/reserves 0.53\u00d7.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| RAY / USDC | raydium | $5,482,853 | $1,864,182 | -5.0% |\n| RAY / SOL | raydium | $3,388,984 | $253,596 | -4.4% |\n| RAY / USDT | raydium | $1,346,483 | $501,577 | -5.3% |\n| RAY / SOL 0.05% | raydium-clmm | $1,327,875 | $3,806,141 | -5.2% |\n| RAY / SOL 0.25% | raydium-clmm | $357,243 | $41,624 | -3.8% |\n| RAY / ETH | raydium | $298,788 | $8,615 | -5.5% |\n| RAY / USDC 0.25% | raydium-clmm | $153,030 | $45,650 | -5.0% |\n| mSOL / RAY | raydium | $122,151 | $7,565 | -4.0% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: unavailable (public RPC rate limit \u2014 see Risks & unknowns)\n- On-chain supply: 554,997,256 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** \u2014 mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** \u2014 freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** \u2014 Total pool reserves are $12,986,013 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** \u2014 Top pool holds 42.2% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[UNKNOWN] Holder concentration unavailable** \u2014 getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify. _(source: Solana RPC getTokenLargestAccounts)_\n- **[OK] Volatility within normal range for the class** \u2014 30d daily volatility is 4.7%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** \u2014 FDV/market cap = 2.06\u00d7. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Decentralized Exchange (DEX). SOL 7d: -4.2%. Category median 7d: -4.4%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Hyperliquid (HYPE) | $15,054,559,698 | -2.2% |\n| Uniswap (UNI) | $2,680,684,760 | -8.3% |\n| Aster (ASTER) | $1,027,043,739 | -21.5% |\n| Pump.fun (PUMP) | $910,025,631 | -2.3% |\n| Jupiter (JUP) | $773,569,633 | -4.4% |\n\n## Why it moved (7d)\n- Token 7d return is -1.7% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.21 (correlation 0.83, n=30 daily returns), so the market-beta component explains about -5.0% of the move.\n- Residual (token-specific alpha) is +3.3% \u2014 the token outperformed what market beta alone predicts.\n- Category median 7d return is -4.4%; the token beat its category by +2.7%.\n- Volume signal: last-3d average volume is 1.28\u00d7 the 30d mean (z-score 0.76) \u2014 volume was broadly in line with the 30d baseline.\n- DEX turnover: 24h volume $6,843,048 equals 0.53\u00d7 total reserves \u2014 turnover is moderate relative to depth.\n\n## Risks & unknowns\n- Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 403 for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R | 2026-12-04T04:04:58.502Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/raydium | 2026-12-04T04:04:59.504Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/raydium/market_chart?vs_currency=usd&days=30 | 2026-12-04T04:05:00.671Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?page=1 | 2026-12-04T04:05:01.981Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T04:05:02.475Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-exchange&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T04:05:19.450Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
+      "markdown": "# Token Due Diligence Memo — Raydium (RAY)\n\n- **Risk rating:** Moderate (score 2)\n- **Generated:** 2026-12-04T05:56:55.406Z\n- **Solana mint:** `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R`\n- **CoinGecko id:** raydium\n\n## Executive summary\nRaydium (RAY) — risk rating Moderate (score 2). Price $1.27, market cap $343,512,196, 7d -1.7% vs SOL -4.2%. DEX reserves $12,986,013 across 20 pools. High-severity flags: top-10 holder concentration > 50%. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $1.27 |\n| Market cap | $343,512,196 |\n| FDV | $706,200,388 |\n| 24h volume (DEX) | $6,843,048 |\n| 7d change | -1.7% |\n| 30d change | -27.6% |\n| Daily volatility (30d) | 4.7% |\n| Max drawdown (30d) | -30.6% |\n| Circulating / total supply | 269,963,496 / 554,997,256 |\n\n## Liquidity\nTotal reserves $12,986,013 across 20 pools; top pool share 42.2%; 24h volume/reserves 0.53×.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| RAY / USDC | raydium | $5,482,853 | $1,864,182 | -5.0% |\n| RAY / SOL | raydium | $3,388,984 | $253,596 | -4.4% |\n| RAY / USDT | raydium | $1,346,483 | $501,577 | -5.3% |\n| RAY / SOL 0.05% | raydium-clmm | $1,327,875 | $3,806,141 | -5.2% |\n| RAY / SOL 0.25% | raydium-clmm | $357,243 | $41,624 | -3.8% |\n| RAY / ETH | raydium | $298,788 | $8,615 | -5.5% |\n| RAY / USDC 0.25% | raydium-clmm | $153,030 | $45,650 | -5.0% |\n| mSOL / RAY | raydium | $122,151 | $7,565 | -4.0% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: 82.8% of supply\n- On-chain supply: 554,997,256 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** — mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** — freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** — Total pool reserves are $12,986,013 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** — Top pool holds 42.2% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[HIGH] Top-10 holder concentration > 50%** — Top 10 holders hold 82.8% of supply. _(source: CoinGecko /onchain top_holders)_\n- **[OK] Volatility within normal range for the class** — 30d daily volatility is 4.7%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** — FDV/market cap = 2.06×. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Decentralized Exchange (DEX). SOL 7d: -4.2%. Category median 7d: -4.4%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Hyperliquid (HYPE) | $15,054,559,698 | -2.2% |\n| Uniswap (UNI) | $2,680,684,760 | -8.3% |\n| Aster (ASTER) | $1,027,043,739 | -21.5% |\n| Pump.fun (PUMP) | $910,025,631 | -2.3% |\n| Jupiter (JUP) | $773,569,633 | -4.4% |\n\n## Why it moved (7d)\n- Token 7d return is -1.7% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.21 (correlation 0.83, n=30 daily returns), so the market-beta component explains about -5.0% of the move.\n- Residual (token-specific alpha) is +3.3% — the token outperformed what market beta alone predicts.\n- Category median 7d return is -4.4%; the token beat its category by +2.7%.\n- Volume signal: last-3d average volume is 1.28× the 30d mean (z-score 0.76) — volume was broadly in line with the 30d baseline.\n- DEX turnover: 24h volume $6,843,048 equals 0.53× total reserves — turnover is moderate relative to depth.\n\n## Risks & unknowns\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R | 2026-12-04T05:56:55.406Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/raydium | 2026-12-04T05:56:55.417Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/raydium/market_chart?vs_currency=usd&days=30 | 2026-12-04T05:56:55.420Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?page=1 | 2026-12-04T05:56:55.428Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T05:56:55.428Z |\n| Top-10 holder concentration | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/top_holders | 2026-12-04T05:56:56.492Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-exchange&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T05:56:56.493Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
     },
     {
-      "generatedAt": "2026-12-04T04:05:19.452Z",
+      "generatedAt": "2026-12-04T05:56:56.495Z",
       "input": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
       "token": {
         "name": "Pyth Network",
@@ -5265,14 +5406,57 @@
         "volume24hUsd": 690578.67080394,
         "topPoolSharePct": 61.75789974367672,
         "volumeToReserve": 1.6173992800055654,
-        "oldestPoolAgeDays": 1109.6544084953703
+        "oldestPoolAgeDays": 1109.7318694907408
       },
       "control": {
         "mintAuthority": null,
         "freezeAuthority": null,
         "decimals": 6,
         "supplyUi": 9999957740.458832,
-        "top10SharePct": null
+        "top10SharePct": 45.70349999999999,
+        "topAccounts": [
+          {
+            "address": "5WumPYv4jDPRqWjWr3EeybLczpcohHrMPShK9WQ85qfY",
+            "percentage": 12.7219
+          },
+          {
+            "address": "9HwAxuuowYi3396rfUPk2dFzGvB1H87i8oC2BkEcR4QD",
+            "percentage": 5.8461
+          },
+          {
+            "address": "Ffz4sGA4ZM5i5s6dgP4oHNUoc5q4pEV3gTarULYcjc2Q",
+            "percentage": 5.7489
+          },
+          {
+            "address": "E294htaeagKoGLJmCpr4gkJF3B4uUEnTcq7kExX7WJGM",
+            "percentage": 5.1228
+          },
+          {
+            "address": "8m5Aj17QvyLXuS747LEWMhoQ7gWrSNXia2ZfpBK4C5za",
+            "percentage": 4.7126
+          },
+          {
+            "address": "5cz3Jz3QnDmTsQiw5MwkfV9tq4zf2yCzWcH7tXq5BxCw",
+            "percentage": 3.4215
+          },
+          {
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "percentage": 2.4
+          },
+          {
+            "address": "3Fy5oFavnWzTZ8YRBhZkyT3ioKtBSDVVxFkbSPefJHyF",
+            "percentage": 2.1399
+          },
+          {
+            "address": "HTyLUKeseSzwb5wk1qXPMZUgi857BUfgH36KRL98EUzn",
+            "percentage": 1.8
+          },
+          {
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "percentage": 1.7898
+          }
+        ],
+        "top10Source": "CoinGecko /onchain top_holders"
       },
       "peers": [
         {
@@ -5337,36 +5521,40 @@
         {
           "figure": "Token identity, FDV, reserves (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
-          "fetchedAt": "2026-12-04T04:05:20.197Z"
+          "fetchedAt": "2026-12-04T05:56:56.500Z"
         },
         {
           "figure": "Price, market cap, FDV, supply, categories",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/pyth-network",
-          "fetchedAt": "2026-12-04T04:05:20.954Z"
+          "fetchedAt": "2026-12-04T05:56:56.514Z"
         },
         {
           "figure": "30d price/volume series, volatility, drawdown",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/pyth-network/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T04:05:22.098Z"
+          "fetchedAt": "2026-12-04T05:56:56.517Z"
         },
         {
           "figure": "Pool reserves, DEX volume, pool age (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?page=1",
-          "fetchedAt": "2026-12-04T04:05:23.894Z"
+          "fetchedAt": "2026-12-04T05:56:56.523Z"
         },
         {
           "figure": "Mint/freeze authority, on-chain supply",
           "endpoint": "Solana RPC getAccountInfo (api.mainnet-beta.solana.com)",
-          "fetchedAt": "2026-12-04T04:05:24.316Z"
+          "fetchedAt": "2026-12-04T05:56:56.524Z"
+        },
+        {
+          "figure": "Top-10 holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/top_holders",
+          "fetchedAt": "2026-12-04T05:56:57.951Z"
         },
         {
           "figure": "Category peer market caps & 7d changes",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=infrastructure&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d",
-          "fetchedAt": "2026-12-04T04:06:01.184Z"
+          "fetchedAt": "2026-12-04T05:56:57.963Z"
         }
       ],
       "unknowns": [
-        "Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 429 (rate limited) for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.",
         "This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.",
         "Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration."
       ],
@@ -6556,10 +6744,10 @@
         "lines": [
           "Token 7d return is -6.3% vs SOL -4.2% over the same window.",
           "Estimated 30d beta to SOL is 1.28 (correlation 0.79, n=30 daily returns), so the market-beta component explains about -5.3% of the move.",
-          "Residual (token-specific alpha) is -1.0% \u2014 the move is mostly explained by the broader market.",
+          "Residual (token-specific alpha) is -1.0% — the move is mostly explained by the broader market.",
           "Category median 7d return is -9.7%; the token beat its category by +3.4%.",
-          "Volume signal: last-3d average volume is 1.20\u00d7 the 30d mean (z-score 0.60) \u2014 volume was broadly in line with the 30d baseline.",
-          "DEX turnover: 24h volume $690,579 equals 1.62\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "Volume signal: last-3d average volume is 1.20× the 30d mean (z-score 0.60) — volume was broadly in line with the 30d baseline.",
+          "DEX turnover: 24h volume $690,579 equals 1.62× total reserves — very high churn relative to depth, consistent with speculative flow."
         ]
       },
       "flags": [
@@ -6588,10 +6776,10 @@
           "source": "CoinGecko /onchain pools"
         },
         {
-          "severity": "unknown",
-          "title": "Holder concentration unavailable",
-          "evidence": "getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify.",
-          "source": "Solana RPC getTokenLargestAccounts"
+          "severity": "medium",
+          "title": "Top-10 holder concentration elevated",
+          "evidence": "Top 10 holders hold 45.7% of supply.",
+          "source": "CoinGecko /onchain top_holders"
         },
         {
           "severity": "ok",
@@ -6602,15 +6790,15 @@
         {
           "severity": "ok",
           "title": "FDV close to market cap",
-          "evidence": "FDV/market cap = 1.27\u00d7.",
+          "evidence": "FDV/market cap = 1.27×.",
           "source": "CoinGecko coin detail"
         }
       ],
       "rating": {
-        "score": 0.5,
+        "score": 1,
         "rating": "Low"
       },
-      "summary": "Pyth Network (PYTH) \u2014 risk rating Low (score 0.5). Price $0.0456, market cap $358,909,509, 7d -6.3% vs SOL -4.2%. DEX reserves $426,969 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.",
+      "summary": "Pyth Network (PYTH) — risk rating Low (score 1). Price $0.0456, market cap $358,909,509, 7d -6.3% vs SOL -4.2%. DEX reserves $426,969 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.",
       "qa": [
         {
           "q": "Can the team mint more tokens?",
@@ -6626,15 +6814,15 @@
         },
         {
           "q": "How concentrated are the largest holders?",
-          "a": "Unavailable in this run: getTokenLargestAccounts is heavily rate-limited on public RPC endpoints. This memo does not assume concentration is low \u2014 re-run with a dedicated RPC (SOLANA_RPC_URL, e.g. a free Helius key) to verify."
+          "a": "The top 10 holders hold 45.7% of total supply (9,999,957,740 tokens). Note: holders include pool/treasury accounts, so this is an upper bound on whale concentration. Evidence: CoinGecko /onchain top_holders."
         },
         {
           "q": "Why did it move over the last 7 days?",
-          "a": "Token 7d return is -6.3% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.28 (correlation 0.79, n=30 daily returns), so the market-beta component explains about -5.3% of the move. Residual (token-specific alpha) is -1.0% \u2014 the move is mostly explained by the broader market. Category median 7d return is -9.7%; the token beat its category by +3.4%. Volume signal: last-3d average volume is 1.20\u00d7 the 30d mean (z-score 0.60) \u2014 volume was broadly in line with the 30d baseline. DEX turnover: 24h volume $690,579 equals 1.62\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "a": "Token 7d return is -6.3% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.28 (correlation 0.79, n=30 daily returns), so the market-beta component explains about -5.3% of the move. Residual (token-specific alpha) is -1.0% — the move is mostly explained by the broader market. Category median 7d return is -9.7%; the token beat its category by +3.4%. Volume signal: last-3d average volume is 1.20× the 30d mean (z-score 0.60) — volume was broadly in line with the 30d baseline. DEX turnover: 24h volume $690,579 equals 1.62× total reserves — very high churn relative to depth, consistent with speculative flow."
         },
         {
           "q": "What is the single biggest risk?",
-          "a": "No high/medium flags triggered in this run; residual risk is mainly general market volatility. See Security flags for the full checklist."
+          "a": "Top-10 holder concentration elevated. Top 10 holders hold 45.7% of supply. Overall risk rating: Low (score 1)."
         }
       ],
       "steps": [
@@ -6643,78 +6831,78 @@
           "label": "Resolve token",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}",
           "status": "ok",
-          "ms": 745,
+          "ms": 5,
           "summary": "Pyth Network (PYTH), CoinGecko id \"pyth-network\" via CoinGecko /onchain",
-          "fetchedAt": "2026-12-04T04:05:19.452Z"
+          "fetchedAt": "2026-12-04T05:56:56.495Z"
         },
         {
           "id": "cg-detail",
           "label": "CoinGecko coin detail",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/pyth-network",
           "status": "ok",
-          "ms": 758,
-          "summary": "Pyth Network \u00b7 mcap $358,909,509 \u00b7 categories: Infrastructure, Decentralized Finance (DeFi), Oracle",
-          "fetchedAt": "2026-12-04T04:05:20.197Z"
+          "ms": 14,
+          "summary": "Pyth Network · mcap $358,909,509 · categories: Infrastructure, Decentralized Finance (DeFi), Oracle",
+          "fetchedAt": "2026-12-04T05:56:56.500Z"
         },
         {
           "id": "chart",
           "label": "Price & volume history (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/pyth-network/market_chart?days=30",
           "status": "ok",
-          "ms": 1145,
-          "summary": "7d -6.3% \u00b7 30d -32.6% \u00b7 vol 5.3%/day",
-          "fetchedAt": "2026-12-04T04:05:20.955Z"
+          "ms": 4,
+          "summary": "7d -6.3% · 30d -32.6% · vol 5.3%/day",
+          "fetchedAt": "2026-12-04T05:56:56.514Z"
         },
         {
           "id": "sol-chart",
           "label": "SOL benchmark (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?days=30",
           "status": "ok",
-          "ms": 1,
+          "ms": 3,
           "summary": "SOL 7d -4.2%",
-          "fetchedAt": "2026-12-04T04:05:22.100Z"
+          "fetchedAt": "2026-12-04T05:56:56.518Z"
         },
         {
           "id": "pools",
           "label": "DEX liquidity pools",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}/pools",
           "status": "ok",
-          "ms": 1793,
-          "summary": "20 pools \u00b7 reserves $426,969 \u00b7 top pool 61.8%",
-          "fetchedAt": "2026-12-04T04:05:22.101Z"
+          "ms": 3,
+          "summary": "20 pools · reserves $426,969 · top pool 61.8%",
+          "fetchedAt": "2026-12-04T05:56:56.521Z"
         },
         {
           "id": "mint",
           "label": "Mint / freeze authority (RPC)",
           "endpoint": "Solana RPC getAccountInfo",
           "status": "ok",
-          "ms": 423,
-          "summary": "mintAuthority renounced \u00b7 freezeAuthority none \u00b7 supply 9,999,957,740",
-          "fetchedAt": "2026-12-04T04:05:23.894Z"
+          "ms": 0,
+          "summary": "mintAuthority renounced · freezeAuthority none · supply 9,999,957,740",
+          "fetchedAt": "2026-12-04T05:56:56.524Z"
         },
         {
           "id": "largest",
-          "label": "Top holder concentration (RPC)",
-          "endpoint": "Solana RPC getTokenLargestAccounts",
-          "status": "warn",
-          "ms": 36016,
-          "summary": "Unavailable (RPC rate limit) \u2014 memo flags this as unknown, not safe",
-          "fetchedAt": "2026-12-04T04:05:24.317Z"
+          "label": "Top holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{mint}/top_holders",
+          "status": "ok",
+          "ms": 1427,
+          "summary": "Top 10 holders hold 45.7% of supply",
+          "fetchedAt": "2026-12-04T05:56:56.524Z"
         },
         {
           "id": "peers",
           "label": "Category peers",
-          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=\u2026",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=…",
           "status": "ok",
-          "ms": 851,
+          "ms": 13,
           "summary": "Infrastructure: 5 peers loaded",
-          "fetchedAt": "2026-12-04T04:06:00.333Z"
+          "fetchedAt": "2026-12-04T05:56:57.951Z"
         }
       ],
-      "markdown": "# Token Due Diligence Memo \u2014 Pyth Network (PYTH)\n\n- **Risk rating:** Low (score 0.5)\n- **Generated:** 2026-12-04T04:05:19.452Z\n- **Solana mint:** `HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3`\n- **CoinGecko id:** pyth-network\n\n## Executive summary\nPyth Network (PYTH) \u2014 risk rating Low (score 0.5). Price $0.0456, market cap $358,909,509, 7d -6.3% vs SOL -4.2%. DEX reserves $426,969 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.0456 |\n| Market cap | $358,909,509 |\n| FDV | $455,760,553 |\n| 24h volume (DEX) | $690,579 |\n| 7d change | -6.3% |\n| 30d change | -32.6% |\n| Daily volatility (30d) | 5.3% |\n| Max drawdown (30d) | -33.9% |\n| Circulating / total supply | 7,874,957,740 / 9,999,957,740 |\n\n## Liquidity\nTotal reserves $426,969 across 20 pools; top pool share 61.8%; 24h volume/reserves 1.62\u00d7.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| PYTH / SOL 0.25% | raydium-clmm | $263,687 | $353,584 | -7.5% |\n| PYTH / SOL | orca | $56,476 | $303,704 | -8.1% |\n| JUP / PYTH 1% | raydium-clmm | $33,103 | $1,994 | -7.3% |\n| JTO / PYTH | orca | $12,145 | $125.38 | -3.0% |\n| USDC / PYTH | orca | $11,586 | $2,756 | -8.1% |\n| USDC / PYTH | orca | $9,601 | $6,804 | -8.3% |\n| PYTH / bSOL | meteora | $5,840 | $579.07 | -8.0% |\n| PYTH / USDC | meteora | $5,204 | $12,089 | -7.6% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: unavailable (public RPC rate limit \u2014 see Risks & unknowns)\n- On-chain supply: 9,999,957,740 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** \u2014 mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** \u2014 freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** \u2014 Total pool reserves are $426,969 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** \u2014 Top pool holds 61.8% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[UNKNOWN] Holder concentration unavailable** \u2014 getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify. _(source: Solana RPC getTokenLargestAccounts)_\n- **[OK] Volatility within normal range for the class** \u2014 30d daily volatility is 5.3%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** \u2014 FDV/market cap = 1.27\u00d7. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Infrastructure. SOL 7d: -4.2%. Category median 7d: -9.7%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Chainlink (LINK) | $6,553,814,298 | -9.5% |\n| Litecoin (LTC) | $3,098,774,473 | -10.3% |\n| Quant (QNT) | $1,962,626,878 | -10.4% |\n| Internet Computer (ICP) | $1,038,363,909 | -9.7% |\n| Beldex (BDX) | $545,857,871 | +2.5% |\n\n## Why it moved (7d)\n- Token 7d return is -6.3% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.28 (correlation 0.79, n=30 daily returns), so the market-beta component explains about -5.3% of the move.\n- Residual (token-specific alpha) is -1.0% \u2014 the move is mostly explained by the broader market.\n- Category median 7d return is -9.7%; the token beat its category by +3.4%.\n- Volume signal: last-3d average volume is 1.20\u00d7 the 30d mean (z-score 0.60) \u2014 volume was broadly in line with the 30d baseline.\n- DEX turnover: 24h volume $690,579 equals 1.62\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 429 (rate limited) for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 | 2026-12-04T04:05:20.197Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/pyth-network | 2026-12-04T04:05:20.954Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/pyth-network/market_chart?vs_currency=usd&days=30 | 2026-12-04T04:05:22.098Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?page=1 | 2026-12-04T04:05:23.894Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T04:05:24.316Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=infrastructure&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T04:06:01.184Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
+      "markdown": "# Token Due Diligence Memo — Pyth Network (PYTH)\n\n- **Risk rating:** Low (score 1)\n- **Generated:** 2026-12-04T05:56:56.495Z\n- **Solana mint:** `HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3`\n- **CoinGecko id:** pyth-network\n\n## Executive summary\nPyth Network (PYTH) — risk rating Low (score 1). Price $0.0456, market cap $358,909,509, 7d -6.3% vs SOL -4.2%. DEX reserves $426,969 across 20 pools. No high-severity flags triggered. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.0456 |\n| Market cap | $358,909,509 |\n| FDV | $455,760,553 |\n| 24h volume (DEX) | $690,579 |\n| 7d change | -6.3% |\n| 30d change | -32.6% |\n| Daily volatility (30d) | 5.3% |\n| Max drawdown (30d) | -33.9% |\n| Circulating / total supply | 7,874,957,740 / 9,999,957,740 |\n\n## Liquidity\nTotal reserves $426,969 across 20 pools; top pool share 61.8%; 24h volume/reserves 1.62×.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| PYTH / SOL 0.25% | raydium-clmm | $263,687 | $353,584 | -7.5% |\n| PYTH / SOL | orca | $56,476 | $303,704 | -8.1% |\n| JUP / PYTH 1% | raydium-clmm | $33,103 | $1,994 | -7.3% |\n| JTO / PYTH | orca | $12,145 | $125.38 | -3.0% |\n| USDC / PYTH | orca | $11,586 | $2,756 | -8.1% |\n| USDC / PYTH | orca | $9,601 | $6,804 | -8.3% |\n| PYTH / bSOL | meteora | $5,840 | $579.07 | -8.0% |\n| PYTH / USDC | meteora | $5,204 | $12,089 | -7.6% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: 45.7% of supply\n- On-chain supply: 9,999,957,740 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** — mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** — freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[OK] Liquidity depth adequate** — Total pool reserves are $426,969 across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[OK] Liquidity spread across pools** — Top pool holds 61.8% of reserves across 20 pools. _(source: CoinGecko /onchain pools)_\n- **[MEDIUM] Top-10 holder concentration elevated** — Top 10 holders hold 45.7% of supply. _(source: CoinGecko /onchain top_holders)_\n- **[OK] Volatility within normal range for the class** — 30d daily volatility is 5.3%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** — FDV/market cap = 1.27×. _(source: CoinGecko coin detail)_\n\n## Market context & peers\nPrimary category: Infrastructure. SOL 7d: -4.2%. Category median 7d: -9.7%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Chainlink (LINK) | $6,553,814,298 | -9.5% |\n| Litecoin (LTC) | $3,098,774,473 | -10.3% |\n| Quant (QNT) | $1,962,626,878 | -10.4% |\n| Internet Computer (ICP) | $1,038,363,909 | -9.7% |\n| Beldex (BDX) | $545,857,871 | +2.5% |\n\n## Why it moved (7d)\n- Token 7d return is -6.3% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.28 (correlation 0.79, n=30 daily returns), so the market-beta component explains about -5.3% of the move.\n- Residual (token-specific alpha) is -1.0% — the move is mostly explained by the broader market.\n- Category median 7d return is -9.7%; the token beat its category by +3.4%.\n- Volume signal: last-3d average volume is 1.20× the 30d mean (z-score 0.60) — volume was broadly in line with the 30d baseline.\n- DEX turnover: 24h volume $690,579 equals 1.62× total reserves — very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 | 2026-12-04T05:56:56.500Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/pyth-network | 2026-12-04T05:56:56.514Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/pyth-network/market_chart?vs_currency=usd&days=30 | 2026-12-04T05:56:56.517Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?page=1 | 2026-12-04T05:56:56.523Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T05:56:56.524Z |\n| Top-10 holder concentration | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/top_holders | 2026-12-04T05:56:57.951Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=infrastructure&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T05:56:57.963Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
     },
     {
-      "generatedAt": "2026-12-04T04:06:01.186Z",
+      "generatedAt": "2026-12-04T05:56:57.966Z",
       "input": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
       "token": {
         "name": "BB84",
@@ -6777,14 +6965,57 @@
         "volume24hUsd": 118998.856073018,
         "topPoolSharePct": 99.1537474876499,
         "volumeToReserve": 3.0889984993687416,
-        "oldestPoolAgeDays": 26.50473861111111
+        "oldestPoolAgeDays": 26.58173599537037
       },
       "control": {
         "mintAuthority": null,
         "freezeAuthority": null,
         "decimals": 6,
         "supplyUi": 849996101.501166,
-        "top10SharePct": null
+        "top10SharePct": 71.8105,
+        "topAccounts": [
+          {
+            "address": "7AeeSYfNkqiLAhPX4tUkaGPx7V8as73t1bnS1DqLR97M",
+            "percentage": 11.5503
+          },
+          {
+            "address": "MsqtX1jBZgZBr8yXin4m7invcHipmpedq5ct56uqSNF",
+            "percentage": 10.975
+          },
+          {
+            "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+            "percentage": 10.2854
+          },
+          {
+            "address": "984QbNvavCAiqD2g8jrXeKMGMkzw9ZmedSdZFVhUUPdd",
+            "percentage": 8.2236
+          },
+          {
+            "address": "DbHNn5fNuaUuwuvFBsXL9CVvmZkoRJmhZudZgGcaXyWh",
+            "percentage": 8.2216
+          },
+          {
+            "address": "DRXTsHg8mDFbLQbngNBCVN2oxeB5XbrBhYX3eQCZEZrD",
+            "percentage": 7.8203
+          },
+          {
+            "address": "BFSRRgB88py6kD7KZV4641cM48xvqpfrjPZrFw9qJni8",
+            "percentage": 5.2135
+          },
+          {
+            "address": "3xg6PdxsxHuZSSnKXEgErqMcXBQuRhv58vvvAB47ZJer",
+            "percentage": 3.8752
+          },
+          {
+            "address": "FiCecJLP7nd7bqc56iR5vmnf9fDodTMKyG7W5hmj8gKq",
+            "percentage": 3.0811
+          },
+          {
+            "address": "e9deiRE6ut6J7MgVtPjw3Sy39Nt6d6PY8C5zTCpnZwS",
+            "percentage": 2.5645
+          }
+        ],
+        "top10Source": "CoinGecko /onchain top_holders"
       },
       "peers": [
         {
@@ -6840,36 +7071,40 @@
         {
           "figure": "Token identity, FDV, reserves (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
-          "fetchedAt": "2026-12-04T04:06:01.799Z"
+          "fetchedAt": "2026-12-04T05:56:57.966Z"
         },
         {
           "figure": "Price, market cap, FDV, supply, categories",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bb84",
-          "fetchedAt": "2026-12-04T04:06:03.209Z"
+          "fetchedAt": "2026-12-04T05:56:57.970Z"
         },
         {
           "figure": "30d price/volume series, volatility, drawdown",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bb84/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T04:06:04.342Z"
+          "fetchedAt": "2026-12-04T05:56:57.973Z"
         },
         {
           "figure": "Pool reserves, DEX volume, pool age (CoinGecko /onchain)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-          "fetchedAt": "2026-12-04T04:06:05.415Z"
+          "fetchedAt": "2026-12-04T05:56:57.989Z"
         },
         {
           "figure": "Mint/freeze authority, on-chain supply",
           "endpoint": "Solana RPC getAccountInfo (api.mainnet-beta.solana.com)",
-          "fetchedAt": "2026-12-04T04:06:06.130Z"
+          "fetchedAt": "2026-12-04T05:56:57.990Z"
+        },
+        {
+          "figure": "Top-10 holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/top_holders",
+          "fetchedAt": "2026-12-04T05:56:59.097Z"
         },
         {
           "figure": "Category peer market caps & 7d changes",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=wallets&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d",
-          "fetchedAt": "2026-12-04T04:06:36.221Z"
+          "fetchedAt": "2026-12-04T05:56:59.101Z"
         }
       ],
       "unknowns": [
-        "Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 429 (rate limited) for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.",
         "This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.",
         "Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration."
       ],
@@ -7386,31 +7621,31 @@
         ],
         [
           1795942800000,
-          9.73571053833869e-05
+          0.0000973571053833869
         ],
         [
           1795957200000,
-          9.883240061222532e-05
+          0.00009883240061222532
         ],
         [
           1795971600000,
-          9.551215851400378e-05
+          0.00009551215851400378
         ],
         [
           1795986000000,
-          9.820600940284932e-05
+          0.00009820600940284932
         ],
         [
           1796000400000,
-          9.929169865360517e-05
+          0.00009929169865360517
         ],
         [
           1796014800000,
-          9.457921956036117e-05
+          0.00009457921956036117
         ],
         [
           1796029200000,
-          9.706004216354862e-05
+          0.00009706004216354862
         ],
         [
           1796043600000,
@@ -7418,63 +7653,63 @@
         ],
         [
           1796058000000,
-          9.601111368957697e-05
+          0.00009601111368957697
         ],
         [
           1796072400000,
-          8.47094984405253e-05
+          0.0000847094984405253
         ],
         [
           1796086800000,
-          8.676162220350544e-05
+          0.00008676162220350544
         ],
         [
           1796101200000,
-          8.838163172161502e-05
+          0.00008838163172161502
         ],
         [
           1796115600000,
-          8.820526723375724e-05
+          0.00008820526723375724
         ],
         [
           1796130000000,
-          8.344553197445656e-05
+          0.00008344553197445656
         ],
         [
           1796144400000,
-          8.28761456178308e-05
+          0.0000828761456178308
         ],
         [
           1796158800000,
-          6.555816450443422e-05
+          0.00006555816450443422
         ],
         [
           1796173200000,
-          6.199465847522219e-05
+          0.00006199465847522219
         ],
         [
           1796187600000,
-          6.495081309036798e-05
+          0.00006495081309036798
         ],
         [
           1796202000000,
-          6.693099475311085e-05
+          0.00006693099475311085
         ],
         [
           1796216400000,
-          6.659171070391446e-05
+          0.00006659171070391446
         ],
         [
           1796230800000,
-          6.404412963246856e-05
+          0.00006404412963246856
         ],
         [
           1796245200000,
-          6.407454687620534e-05
+          0.00006407454687620534
         ],
         [
           1796259600000,
-          6.534305893231542e-05
+          0.00006534305893231542
         ],
         [
           1796274000000,
@@ -8139,10 +8374,10 @@
         "lines": [
           "Token 7d return is +78.1% vs SOL -4.2% over the same window.",
           "Estimated 30d beta to SOL is 1.04 (correlation 0.11, n=26 daily returns), so the market-beta component explains about -4.3% of the move.",
-          "Residual (token-specific alpha) is +82.4% \u2014 the token outperformed what market beta alone predicts.",
+          "Residual (token-specific alpha) is +82.4% — the token outperformed what market beta alone predicts.",
           "Category median 7d return is -8.6%; the token beat its category by +86.6%.",
-          "Volume signal: last-3d average volume is 4.94\u00d7 the 30d mean (z-score 2.02) \u2014 unusually heavy trading accompanied the move.",
-          "DEX turnover: 24h volume $118,999 equals 3.09\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "Volume signal: last-3d average volume is 4.94× the 30d mean (z-score 2.02) — unusually heavy trading accompanied the move.",
+          "DEX turnover: 24h volume $118,999 equals 3.09× total reserves — very high churn relative to depth, consistent with speculative flow."
         ]
       },
       "flags": [
@@ -8161,7 +8396,7 @@
         {
           "severity": "high",
           "title": "Very low liquidity",
-          "evidence": "Total pool reserves are $38,523 (< $50k) \u2014 modest sell orders can move price sharply.",
+          "evidence": "Total pool reserves are $38,523 (< $50k) — modest sell orders can move price sharply.",
           "source": "CoinGecko /onchain pools"
         },
         {
@@ -8171,10 +8406,10 @@
           "source": "CoinGecko /onchain pools"
         },
         {
-          "severity": "unknown",
-          "title": "Holder concentration unavailable",
-          "evidence": "getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify.",
-          "source": "Solana RPC getTokenLargestAccounts"
+          "severity": "high",
+          "title": "Top-10 holder concentration > 50%",
+          "evidence": "Top 10 holders hold 71.8% of supply.",
+          "source": "CoinGecko /onchain top_holders"
         },
         {
           "severity": "high",
@@ -8191,7 +8426,7 @@
         {
           "severity": "ok",
           "title": "FDV close to market cap",
-          "evidence": "FDV/market cap = 1.00\u00d7.",
+          "evidence": "FDV/market cap = 1.00×.",
           "source": "CoinGecko coin detail"
         },
         {
@@ -8208,10 +8443,10 @@
         }
       ],
       "rating": {
-        "score": 9.5,
+        "score": 11,
         "rating": "High"
       },
-      "summary": "BB84 (BB84) \u2014 risk rating High (score 9.5). Price $0.000194, market cap $165,079, 7d +78.1% vs SOL -4.2%. DEX reserves $38,523 across 3 pools. High-severity flags: very low liquidity; liquidity concentrated in one pool; extreme volatility. Mint authority renounced; freeze authority absent.",
+      "summary": "BB84 (BB84) — risk rating High (score 11). Price $0.000194, market cap $165,079, 7d +78.1% vs SOL -4.2%. DEX reserves $38,523 across 3 pools. High-severity flags: very low liquidity; liquidity concentrated in one pool; top-10 holder concentration > 50%; extreme volatility. Mint authority renounced; freeze authority absent.",
       "qa": [
         {
           "q": "Can the team mint more tokens?",
@@ -8227,15 +8462,15 @@
         },
         {
           "q": "How concentrated are the largest holders?",
-          "a": "Unavailable in this run: getTokenLargestAccounts is heavily rate-limited on public RPC endpoints. This memo does not assume concentration is low \u2014 re-run with a dedicated RPC (SOLANA_RPC_URL, e.g. a free Helius key) to verify."
+          "a": "The top 10 holders hold 71.8% of total supply (849,996,102 tokens). Note: holders include pool/treasury accounts, so this is an upper bound on whale concentration. Evidence: CoinGecko /onchain top_holders."
         },
         {
           "q": "Why did it move over the last 7 days?",
-          "a": "Token 7d return is +78.1% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.04 (correlation 0.11, n=26 daily returns), so the market-beta component explains about -4.3% of the move. Residual (token-specific alpha) is +82.4% \u2014 the token outperformed what market beta alone predicts. Category median 7d return is -8.6%; the token beat its category by +86.6%. Volume signal: last-3d average volume is 4.94\u00d7 the 30d mean (z-score 2.02) \u2014 unusually heavy trading accompanied the move. DEX turnover: 24h volume $118,999 equals 3.09\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow."
+          "a": "Token 7d return is +78.1% vs SOL -4.2% over the same window. Estimated 30d beta to SOL is 1.04 (correlation 0.11, n=26 daily returns), so the market-beta component explains about -4.3% of the move. Residual (token-specific alpha) is +82.4% — the token outperformed what market beta alone predicts. Category median 7d return is -8.6%; the token beat its category by +86.6%. Volume signal: last-3d average volume is 4.94× the 30d mean (z-score 2.02) — unusually heavy trading accompanied the move. DEX turnover: 24h volume $118,999 equals 3.09× total reserves — very high churn relative to depth, consistent with speculative flow."
         },
         {
           "q": "What is the single biggest risk?",
-          "a": "Very low liquidity. Total pool reserves are $38,523 (< $50k) \u2014 modest sell orders can move price sharply. Overall risk rating: High (score 9.5)."
+          "a": "Very low liquidity. Total pool reserves are $38,523 (< $50k) — modest sell orders can move price sharply. Overall risk rating: High (score 11)."
         }
       ],
       "steps": [
@@ -8244,27 +8479,27 @@
           "label": "Resolve token",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}",
           "status": "ok",
-          "ms": 613,
+          "ms": 0,
           "summary": "BB84 (BB84), CoinGecko id \"bb84\" via CoinGecko /onchain",
-          "fetchedAt": "2026-12-04T04:06:01.186Z"
+          "fetchedAt": "2026-12-04T05:56:57.966Z"
         },
         {
           "id": "cg-detail",
           "label": "CoinGecko coin detail",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bb84",
           "status": "ok",
-          "ms": 1411,
-          "summary": "BB84 \u00b7 mcap $165,079 \u00b7 categories: Solana Ecosystem, Wallets",
-          "fetchedAt": "2026-12-04T04:06:01.799Z"
+          "ms": 4,
+          "summary": "BB84 · mcap $165,079 · categories: Solana Ecosystem, Wallets",
+          "fetchedAt": "2026-12-04T05:56:57.966Z"
         },
         {
           "id": "chart",
           "label": "Price & volume history (30d)",
           "endpoint": "https://pro-api.coingecko.com/api/v3/coins/bb84/market_chart?days=30",
           "status": "ok",
-          "ms": 1134,
-          "summary": "7d +78.1% \u00b7 30d -53.0% \u00b7 vol 32.4%/day",
-          "fetchedAt": "2026-12-04T04:06:03.210Z"
+          "ms": 6,
+          "summary": "7d +78.1% · 30d -53.0% · vol 32.4%/day",
+          "fetchedAt": "2026-12-04T05:56:57.970Z"
         },
         {
           "id": "sol-chart",
@@ -8273,46 +8508,46 @@
           "status": "ok",
           "ms": 2,
           "summary": "SOL 7d -4.2%",
-          "fetchedAt": "2026-12-04T04:06:04.344Z"
+          "fetchedAt": "2026-12-04T05:56:57.976Z"
         },
         {
           "id": "pools",
           "label": "DEX liquidity pools",
           "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{address}/pools",
           "status": "ok",
-          "ms": 1070,
-          "summary": "3 pools \u00b7 reserves $38,523 \u00b7 top pool 99.2%",
-          "fetchedAt": "2026-12-04T04:06:04.346Z"
+          "ms": 12,
+          "summary": "3 pools · reserves $38,523 · top pool 99.2%",
+          "fetchedAt": "2026-12-04T05:56:57.978Z"
         },
         {
           "id": "mint",
           "label": "Mint / freeze authority (RPC)",
           "endpoint": "Solana RPC getAccountInfo",
           "status": "ok",
-          "ms": 714,
-          "summary": "mintAuthority renounced \u00b7 freezeAuthority none \u00b7 supply 849,996,102",
-          "fetchedAt": "2026-12-04T04:06:05.416Z"
+          "ms": 1,
+          "summary": "mintAuthority renounced · freezeAuthority none · supply 849,996,102",
+          "fetchedAt": "2026-12-04T05:56:57.990Z"
         },
         {
           "id": "largest",
-          "label": "Top holder concentration (RPC)",
-          "endpoint": "Solana RPC getTokenLargestAccounts",
-          "status": "warn",
-          "ms": 29433,
-          "summary": "Unavailable (RPC rate limit) \u2014 memo flags this as unknown, not safe",
-          "fetchedAt": "2026-12-04T04:06:06.130Z"
+          "label": "Top holder concentration",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/{mint}/top_holders",
+          "status": "ok",
+          "ms": 1106,
+          "summary": "Top 10 holders hold 71.8% of supply",
+          "fetchedAt": "2026-12-04T05:56:57.991Z"
         },
         {
           "id": "peers",
           "label": "Category peers",
-          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=\u2026",
+          "endpoint": "https://pro-api.coingecko.com/api/v3/coins/markets?category=…",
           "status": "ok",
-          "ms": 658,
+          "ms": 4,
           "summary": "Wallets: 5 peers loaded",
-          "fetchedAt": "2026-12-04T04:06:35.563Z"
+          "fetchedAt": "2026-12-04T05:56:59.097Z"
         }
       ],
-      "markdown": "# Token Due Diligence Memo \u2014 BB84 (BB84)\n\n- **Risk rating:** High (score 9.5)\n- **Generated:** 2026-12-04T04:06:01.186Z\n- **Solana mint:** `BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq`\n- **CoinGecko id:** bb84\n\n## Executive summary\nBB84 (BB84) \u2014 risk rating High (score 9.5). Price $0.000194, market cap $165,079, 7d +78.1% vs SOL -4.2%. DEX reserves $38,523 across 3 pools. High-severity flags: very low liquidity; liquidity concentrated in one pool; extreme volatility. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.000194 |\n| Market cap | $165,079 |\n| FDV | $165,079 |\n| 24h volume (DEX) | $118,999 |\n| 7d change | +78.1% |\n| 30d change | -53.0% |\n| Daily volatility (30d) | 32.4% |\n| Max drawdown (30d) | -85.4% |\n| Circulating / total supply | 849,996,102 / 849,996,102 |\n\n## Liquidity\nTotal reserves $38,523 across 3 pools; top pool share 99.2%; 24h volume/reserves 3.09\u00d7.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| BB84 / SOL | raydium | $38,197 | $118,999 | +83.2% |\n| BB84 / SOL | meteora | $325.67 | $0 | +0.0% |\n| BB84 / SOL | meteora-damm-v2 | $0.3388 | $0 | +0.0% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: unavailable (public RPC rate limit \u2014 see Risks & unknowns)\n- On-chain supply: 849,996,102 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** \u2014 mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** \u2014 freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[HIGH] Very low liquidity** \u2014 Total pool reserves are $38,523 (< $50k) \u2014 modest sell orders can move price sharply. _(source: CoinGecko /onchain pools)_\n- **[HIGH] Liquidity concentrated in one pool** \u2014 Top pool holds 99.2% of reserves. _(source: CoinGecko /onchain pools)_\n- **[UNKNOWN] Holder concentration unavailable** \u2014 getTokenLargestAccounts was rate-limited/unavailable on all configured public RPC endpoints; concentration is NOT assumed safe. Use a dedicated RPC (e.g. Helius) to verify. _(source: Solana RPC getTokenLargestAccounts)_\n- **[HIGH] Extreme volatility** \u2014 30d daily volatility is 32.4% (stdev of daily log returns). _(source: CoinGecko market_chart)_\n- **[MEDIUM] Severe 30d drawdown** \u2014 Max drawdown over 30d is -85.4%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** \u2014 FDV/market cap = 1.00\u00d7. _(source: CoinGecko coin detail)_\n- **[MEDIUM] Micro-cap token** \u2014 Market cap is $165,079 (< $1M); manipulation and exit risk are structurally higher. _(source: CoinGecko / onchain)_\n- **[MEDIUM] Young liquidity pools** \u2014 Oldest pool is 27 days old (< 30d). _(source: CoinGecko /onchain pools)_\n\n## Market context & peers\nPrimary category: Wallets. SOL 7d: -4.2%. Category median 7d: -8.6%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Kaspa (KAS) | $688,856,034 | -8.2% |\n| Beldex (BDX) | $545,857,871 | +2.5% |\n| Backpack (BP) | $177,099,659 | -8.6% |\n| Trust Wallet (TWT) | $114,933,281 | -11.6% |\n| SafePal (SFP) | $78,436,584 | -9.4% |\n\n## Why it moved (7d)\n- Token 7d return is +78.1% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.04 (correlation 0.11, n=26 daily returns), so the market-beta component explains about -4.3% of the move.\n- Residual (token-specific alpha) is +82.4% \u2014 the token outperformed what market beta alone predicts.\n- Category median 7d return is -8.6%; the token beat its category by +86.6%.\n- Volume signal: last-3d average volume is 4.94\u00d7 the 30d mean (z-score 2.02) \u2014 unusually heavy trading accompanied the move.\n- DEX turnover: 24h volume $118,999 equals 3.09\u00d7 total reserves \u2014 very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- Holder concentration unavailable: getTokenLargestAccounts failed on all configured RPC endpoints (HTTP 429 (rate limited) for https://solana-rpc.publicnode.com). Public RPCs rate-limit this method aggressively; set SOLANA_RPC_URL to a dedicated endpoint (e.g. free Helius) to verify. Concentration is not assumed low.\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq | 2026-12-04T04:06:01.799Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/bb84 | 2026-12-04T04:06:03.209Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/bb84/market_chart?vs_currency=usd&days=30 | 2026-12-04T04:06:04.342Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1 | 2026-12-04T04:06:05.415Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T04:06:06.130Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=wallets&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T04:06:36.221Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
+      "markdown": "# Token Due Diligence Memo — BB84 (BB84)\n\n- **Risk rating:** High (score 11)\n- **Generated:** 2026-12-04T05:56:57.966Z\n- **Solana mint:** `BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq`\n- **CoinGecko id:** bb84\n\n## Executive summary\nBB84 (BB84) — risk rating High (score 11). Price $0.000194, market cap $165,079, 7d +78.1% vs SOL -4.2%. DEX reserves $38,523 across 3 pools. High-severity flags: very low liquidity; liquidity concentrated in one pool; top-10 holder concentration > 50%; extreme volatility. Mint authority renounced; freeze authority absent.\n\n## Token snapshot\n| Metric | Value |\n|---|---|\n| Price | $0.000194 |\n| Market cap | $165,079 |\n| FDV | $165,079 |\n| 24h volume (DEX) | $118,999 |\n| 7d change | +78.1% |\n| 30d change | -53.0% |\n| Daily volatility (30d) | 32.4% |\n| Max drawdown (30d) | -85.4% |\n| Circulating / total supply | 849,996,102 / 849,996,102 |\n\n## Liquidity\nTotal reserves $38,523 across 3 pools; top pool share 99.2%; 24h volume/reserves 3.09×.\n\n| Pool | DEX | Reserves | 24h volume | 24h change |\n|---|---|---|---|---|\n| BB84 / SOL | raydium | $38,197 | $118,999 | +83.2% |\n| BB84 / SOL | meteora | $325.67 | $0 | +0.0% |\n| BB84 / SOL | meteora-damm-v2 | $0.3388 | $0 | +0.0% |\n\n## Holders & control\n- Mint authority: renounced (null)\n- Freeze authority: none (null)\n- Top-10 token account share: 71.8% of supply\n- On-chain supply: 849,996,102 (decimals 6)\n\n## Security flags\n- **[OK] Mint authority renounced** — mintAuthority is null on-chain; supply cannot be inflated via mint. _(source: Solana RPC getAccountInfo)_\n- **[OK] No freeze authority** — freezeAuthority is null on-chain; accounts cannot be frozen by the issuer. _(source: Solana RPC getAccountInfo)_\n- **[HIGH] Very low liquidity** — Total pool reserves are $38,523 (< $50k) — modest sell orders can move price sharply. _(source: CoinGecko /onchain pools)_\n- **[HIGH] Liquidity concentrated in one pool** — Top pool holds 99.2% of reserves. _(source: CoinGecko /onchain pools)_\n- **[HIGH] Top-10 holder concentration > 50%** — Top 10 holders hold 71.8% of supply. _(source: CoinGecko /onchain top_holders)_\n- **[HIGH] Extreme volatility** — 30d daily volatility is 32.4% (stdev of daily log returns). _(source: CoinGecko market_chart)_\n- **[MEDIUM] Severe 30d drawdown** — Max drawdown over 30d is -85.4%. _(source: CoinGecko market_chart)_\n- **[OK] FDV close to market cap** — FDV/market cap = 1.00×. _(source: CoinGecko coin detail)_\n- **[MEDIUM] Micro-cap token** — Market cap is $165,079 (< $1M); manipulation and exit risk are structurally higher. _(source: CoinGecko / onchain)_\n- **[MEDIUM] Young liquidity pools** — Oldest pool is 27 days old (< 30d). _(source: CoinGecko /onchain pools)_\n\n## Market context & peers\nPrimary category: Wallets. SOL 7d: -4.2%. Category median 7d: -8.6%.\n\n| Peer | Market cap | 7d change |\n|---|---|---|\n| Kaspa (KAS) | $688,856,034 | -8.2% |\n| Beldex (BDX) | $545,857,871 | +2.5% |\n| Backpack (BP) | $177,099,659 | -8.6% |\n| Trust Wallet (TWT) | $114,933,281 | -11.6% |\n| SafePal (SFP) | $78,436,584 | -9.4% |\n\n## Why it moved (7d)\n- Token 7d return is +78.1% vs SOL -4.2% over the same window.\n- Estimated 30d beta to SOL is 1.04 (correlation 0.11, n=26 daily returns), so the market-beta component explains about -4.3% of the move.\n- Residual (token-specific alpha) is +82.4% — the token outperformed what market beta alone predicts.\n- Category median 7d return is -8.6%; the token beat its category by +86.6%.\n- Volume signal: last-3d average volume is 4.94× the 30d mean (z-score 2.02) — unusually heavy trading accompanied the move.\n- DEX turnover: 24h volume $118,999 equals 3.09× total reserves — very high churn relative to depth, consistent with speculative flow.\n\n## Risks & unknowns\n- This memo covers market, liquidity and on-chain control data only. It does not audit contract code, verify team identity, check social/account authenticity, or detect wash trading; pool reserves can be withdrawn by LPs unless locked/burned, which this tool does not verify.\n- Holder concentration (when available) counts token accounts, including DEX pool and treasury accounts, so it overstates individual-whale concentration.\n\n## Sources\n| Figure | Endpoint | Fetched at |\n|---|---|---|\n| Token identity, FDV, reserves (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq | 2026-12-04T05:56:57.966Z |\n| Price, market cap, FDV, supply, categories | https://pro-api.coingecko.com/api/v3/coins/bb84 | 2026-12-04T05:56:57.970Z |\n| 30d price/volume series, volatility, drawdown | https://pro-api.coingecko.com/api/v3/coins/bb84/market_chart?vs_currency=usd&days=30 | 2026-12-04T05:56:57.973Z |\n| Pool reserves, DEX volume, pool age (CoinGecko /onchain) | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1 | 2026-12-04T05:56:57.989Z |\n| Mint/freeze authority, on-chain supply | Solana RPC getAccountInfo (api.mainnet-beta.solana.com) | 2026-12-04T05:56:57.990Z |\n| Top-10 holder concentration | https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/top_holders | 2026-12-04T05:56:59.097Z |\n| Category peer market caps & 7d changes | https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=wallets&order=market_cap_desc&per_page=8&page=1&price_change_percentage=7d | 2026-12-04T05:56:59.101Z |\n\n_Data powered by CoinGecko (https://www.coingecko.com/en/api). Onchain DEX data via CoinGecko /onchain (CoinGecko's onchain data layer; GeckoTerminal is its public face). Solana control data via Solana JSON-RPC. This memo is automated research tooling, not financial advice._"
     }
   ]
 }
