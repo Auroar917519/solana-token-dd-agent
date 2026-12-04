@@ -8,7 +8,7 @@
 }
 *{box-sizing:border-box}
 html{color-scheme:dark}
-html,body{overflow-x:clip}
+body{overflow-x:clip}
 body{margin:0;background:radial-gradient(1100px 500px at 80% -120px,#16324a55,transparent),var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}
 a{color:var(--teal)}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1280px;margin:0 auto;padding:22px 20px 6px;flex-wrap:wrap}

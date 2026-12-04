@@ -5,7 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Solana Token DD Agent — One-Click Token Due Diligence Memo</title>
 <meta name="description" content="An AI-agent-style due diligence pipeline for Solana tokens: price, liquidity, holder control, risk flags and 7d move attribution, powered by CoinGecko.">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+/* Critical mobile-scroll guarantees, inline so they apply even if a cached
+   stylesheet is served: never pin the trace panel on small screens. */
+html,body{overflow-y:auto;touch-action:pan-y}
+@media(max-width:900px){.layout .trace{position:static!important}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -71,6 +77,6 @@
   <p class="fine">Automated research tooling, not financial advice. Every figure in the memo traces to an endpoint and fetch time in its Sources section.</p>
 </footer>
 
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=3"></script>
 </body>
 </html>
